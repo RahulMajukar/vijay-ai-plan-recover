@@ -1,0 +1,397 @@
+{
+  "synthetic_demo_note": "Simulated demo client for DR/BCP testing (not a real company).",
+  "step1_company": {
+    "company_name": "Lakeside Family Care & Diagnostics (Demo)",
+    "street_address": "4120 Medical Parkway, Suite 180",
+    "city": "Austin",
+    "state": "TX",
+    "zip_code": "78756",
+    "industry": "Healthcare / Outpatient Clinic",
+    "employees_total": 42,
+    "operating_hours": "Mon–Fri 8am–6pm, Sat 9am–1pm",
+    "services": [
+      "Primary care",
+      "Chronic care",
+      "Minor urgent care",
+      "Lab draws"
+    ],
+    "continuity_notes": [
+      "HIPAA-sensitive patient data",
+      "Strong dependency on EHR + internet",
+      "Patient safety is the top priority"
+    ]
+  },
+  "step2_team_members": [
+    {
+      "name": "Dr. Melissa Hart",
+      "role": "Incident Commander / Medical Director",
+      "email": "mhart@lakeside-demohealth.com",
+      "mobile": "+1-512-555-0141",
+      "alternate": {
+        "name": "Jordan Lee",
+        "mobile": "+1-512-555-0188"
+      }
+    },
+    {
+      "name": "Jordan Lee",
+      "role": "Clinic Operations Manager",
+      "email": "jlee@lakeside-demohealth.com",
+      "mobile": "+1-512-555-0188",
+      "alternate": {
+        "name": "Priya Shah",
+        "mobile": "+1-512-555-0164"
+      }
+    },
+    {
+      "name": "Priya Shah",
+      "role": "IT & Systems Lead",
+      "email": "pshah@lakeside-demohealth.com",
+      "mobile": "+1-512-555-0164",
+      "alternate": {
+        "name": "Aaron Kim",
+        "mobile": "+1-512-555-0192"
+      }
+    },
+    {
+      "name": "Aaron Kim",
+      "role": "Facilities & Safety Lead",
+      "email": "akim@lakeside-demohealth.com",
+      "mobile": "+1-512-555-0192",
+      "alternate": {
+        "name": "Jordan Lee",
+        "mobile": "+1-512-555-0188"
+      }
+    },
+    {
+      "name": "Sofia Ramirez",
+      "role": "Billing & Finance Lead",
+      "email": "sramirez@lakeside-demohealth.com",
+      "mobile": "+1-512-555-0127",
+      "alternate": {
+        "name": "Maya Chen",
+        "mobile": "+1-512-555-0116"
+      }
+    },
+    {
+      "name": "Maya Chen",
+      "role": "Patient Communications Lead",
+      "email": "mchen@lakeside-demohealth.com",
+      "mobile": "+1-512-555-0116",
+      "alternate": {
+        "name": "Sofia Ramirez",
+        "mobile": "+1-512-555-0127"
+      }
+    },
+    {
+      "name": "Victor Nguyen",
+      "role": "Data Privacy / HIPAA Officer",
+      "email": "vnguyen@lakeside-demohealth.com",
+      "mobile": "+1-512-555-0133",
+      "alternate": {
+        "name": "Priya Shah",
+        "mobile": "+1-512-555-0164"
+      }
+    }
+  ],
+  "step3_critical_processes": [
+    {
+      "category": "Clinical Operations",
+      "process": "Patient triage & care delivery",
+      "criticality": "High",
+      "owner_role": "Medical Director",
+      "target_rto_hours": 2
+    },
+    {
+      "category": "Digital Operations",
+      "process": "Appointment scheduling & patient check-in",
+      "criticality": "High",
+      "owner_role": "Clinic Operations Manager",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "IT",
+      "process": "EHR access & clinical documentation",
+      "criticality": "High",
+      "owner_role": "IT & Systems Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Clinical Operations",
+      "process": "E-prescribing",
+      "criticality": "High",
+      "owner_role": "Medical Director",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Finance",
+      "process": "Claims submission & billing",
+      "criticality": "Medium",
+      "owner_role": "Billing & Finance Lead",
+      "target_rto_hours": 48
+    },
+    {
+      "category": "Finance",
+      "process": "Payment collection (POS)",
+      "criticality": "Medium",
+      "owner_role": "Billing & Finance Lead",
+      "target_rto_hours": 24
+    },
+    {
+      "category": "Compliance",
+      "process": "HIPAA incident handling",
+      "criticality": "High",
+      "owner_role": "HIPAA Officer",
+      "target_rto_hours": 2
+    },
+    {
+      "category": "Customer Operations",
+      "process": "Patient communications during disruptions",
+      "criticality": "Medium",
+      "owner_role": "Patient Communications Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Marketing",
+      "process": "Website/Google listing updates",
+      "criticality": "Low",
+      "owner_role": "Patient Communications Lead",
+      "target_rto_hours": 72
+    }
+  ],
+  "step4_critical_applications_data": [
+    {
+      "application": "EHR (cloud)",
+      "data_location": "Vendor cloud",
+      "backup": {
+        "method": "Vendor-managed backups + daily export snapshots",
+        "frequency": "Daily export"
+      },
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 1
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "MFA/SSO access",
+        "Vendor availability"
+      ]
+    },
+    {
+      "application": "Scheduling / Patient Portal",
+      "data_location": "Vendor cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Vendor availability"
+      ]
+    },
+    {
+      "application": "Email/Collaboration (Microsoft 365)",
+      "data_location": "Cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Vendor availability"
+      ]
+    },
+    {
+      "application": "Clinic file repository (SharePoint + local NAS)",
+      "data_location": "SharePoint + on-prem NAS",
+      "backup": {
+        "method": "Cloud sync + local snapshots",
+        "frequency": "Every 6 hours"
+      },
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 2
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Local network/Wi-Fi"
+      ]
+    },
+    {
+      "application": "Network/Wi-Fi configuration",
+      "data_location": "On-prem",
+      "backup": {
+        "method": "Config backups + device images",
+        "frequency": "Weekly"
+      },
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 24
+      },
+      "dependencies": [
+        "Spare hardware availability",
+        "Onsite access to network closet"
+      ]
+    },
+    {
+      "application": "Payment terminal system (POS)",
+      "data_location": "Cloud + device",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": 24
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Vendor availability"
+      ]
+    }
+  ],
+  "step5_critical_equipment": [
+    {
+      "equipment": "Vaccine refrigerator + temperature monitoring",
+      "location": "Clinic storage room",
+      "redundancy": "Backup cooler + ice packs",
+      "targets": {
+        "rto_hours": 1,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Vital signs monitors (6 units)",
+      "location": "Exam rooms",
+      "redundancy": "2 spare units",
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Lab centrifuge",
+      "location": "Lab room",
+      "redundancy": "Fallback to nearby reference lab",
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Label printer + barcode scanner",
+      "location": "Lab front desk",
+      "redundancy": "Spare printer available",
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Router/firewall + Wi-Fi access points",
+      "location": "Network closet",
+      "redundancy": "Spare router + config backups",
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 24
+      }
+    },
+    {
+      "equipment": "Laptops (Admin + Providers)",
+      "location": "Clinic + remote",
+      "redundancy": "5 spares + loaner process",
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": 24
+      }
+    },
+    {
+      "equipment": "UPS (network closet)",
+      "location": "Network closet",
+      "redundancy": "UPS only (no generator)",
+      "targets": {
+        "rto_hours": 0,
+        "rpo_hours": null
+      }
+    }
+  ],
+  "step6_key_suppliers": [
+    {
+      "supplier": "Medical supplies distributor",
+      "contact_name": "Erin Blake",
+      "email": "eblake@medsupply-demo.com",
+      "mobile": "+1-469-555-0122",
+      "service_or_product": "PPE, syringes, disposables",
+      "disruption_impact": "Clinic operations constrained; inability to safely provide routine care",
+      "backup_supplier": "AustinCare Supply (local distributor)",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Lab courier / reference lab",
+      "contact_name": "Sam Ortiz",
+      "email": "sortiz@labcourier-demo.com",
+      "mobile": "+1-737-555-0109",
+      "service_or_product": "Sample pickup + processing",
+      "disruption_impact": "Lab services halted; delays in diagnostics",
+      "backup_supplier": "Central Diagnostics (alternate lab)",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Internet provider",
+      "contact_name": "Dispatch",
+      "email": "support@isp-demo.com",
+      "mobile": "+1-800-555-0140",
+      "service_or_product": "Connectivity",
+      "disruption_impact": "EHR and portal access disrupted; clinic throughput reduced",
+      "backup_supplier": "LTE hotspot plan + secondary ISP procurement",
+      "criticality": "High"
+    },
+    {
+      "supplier": "EHR vendor support",
+      "contact_name": "Account Team",
+      "email": "support@ehr-demo.com",
+      "mobile": "+1-877-555-0111",
+      "service_or_product": "EHR availability/support",
+      "disruption_impact": "Clinical documentation impacted; switch to downtime paper workflow",
+      "backup_supplier": "Downtime paper workflow + post-restoration reconciliation",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Waste disposal (biohazard)",
+      "contact_name": "Jenna Miles",
+      "email": "jmiles@waste-demo.com",
+      "mobile": "+1-512-555-0155",
+      "service_or_product": "Medical waste pickup",
+      "disruption_impact": "Compliance and safety risk if pickup delayed",
+      "backup_supplier": "GreenMed Waste (secondary vendor)",
+      "criticality": "Medium"
+    },
+    {
+      "supplier": "HVAC maintenance",
+      "contact_name": "Rick Owens",
+      "email": "rowens@hvac-demo.com",
+      "mobile": "+1-512-555-0177",
+      "service_or_product": "Clinic environment control",
+      "disruption_impact": "Patient comfort; equipment risk for temperature-sensitive items",
+      "backup_supplier": "Secondary vendor on-call",
+      "criticality": "Medium"
+    },
+    {
+      "supplier": "Payroll provider",
+      "contact_name": "Helpdesk",
+      "email": "help@payroll-demo.com",
+      "mobile": "+1-866-555-0106",
+      "service_or_product": "Payroll processing",
+      "disruption_impact": "Delayed payroll; employee dissatisfaction",
+      "backup_supplier": "Manual payroll contingency procedure",
+      "criticality": "Medium"
+    }
+  ]
+}

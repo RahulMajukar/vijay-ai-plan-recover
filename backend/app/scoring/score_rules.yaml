@@ -1,0 +1,44 @@
+score_bands:
+  - min: 90
+    label: Strong / carrier-ready
+  - min: 75
+    label: Good / discount-supporting with minor gaps
+  - min: 60
+    label: Moderate / improvement required
+  - min: 40
+    label: Weak / material gaps
+  - min: 0
+    label: High risk / not carrier-ready
+impact_values:
+  low: 1
+  minor: 1
+  medium: 2
+  moderate: 2
+  high: 3
+  severe: 3
+  critical: 3
+weights:
+  business:
+    rto: 0.25
+    process_criticality: 0.25
+    supplier_controls: 0.20
+    recovery_strategy: 0.20
+    gaps: 0.10
+  facility:
+    equipment_redundancy: 0.30
+    workplace_strategy: 0.25
+    safety_controls: 0.20
+    alternate_capability: 0.15
+    gaps: 0.10
+  employee:
+    role_coverage: 0.30
+    alternates: 0.25
+    communication: 0.20
+    training: 0.15
+    gaps: 0.10
+  cyber:
+    app_criticality: 0.25
+    backup_readiness: 0.30
+    rpo_rto: 0.20
+    dependency_controls: 0.15
+    gaps: 0.10

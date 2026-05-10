@@ -1,0 +1,1351 @@
+{
+  "directed": true,
+  "multigraph": true,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "company",
+      "label": "Lakeside Family Care & Diagnostics (Demo)",
+      "id": "company:lakeside-family-care-diagnostics-demo"
+    },
+    {
+      "type": "process",
+      "label": "Patient triage & care delivery",
+      "id": "process:Patient triage & care delivery"
+    },
+    {
+      "type": "rto",
+      "label": "2.0 hours",
+      "id": "rto:Patient triage & care delivery:2.0"
+    },
+    {
+      "type": "process",
+      "label": "Appointment scheduling & patient check-in",
+      "id": "process:Appointment scheduling & patient check-in"
+    },
+    {
+      "type": "rto",
+      "label": "4.0 hours",
+      "id": "rto:Appointment scheduling & patient check-in:4.0"
+    },
+    {
+      "type": "process",
+      "label": "EHR access & clinical documentation",
+      "id": "process:EHR access & clinical documentation"
+    },
+    {
+      "type": "rto",
+      "label": "4.0 hours",
+      "id": "rto:EHR access & clinical documentation:4.0"
+    },
+    {
+      "type": "process",
+      "label": "E-prescribing",
+      "id": "process:E-prescribing"
+    },
+    {
+      "type": "rto",
+      "label": "4.0 hours",
+      "id": "rto:E-prescribing:4.0"
+    },
+    {
+      "type": "process",
+      "label": "Claims submission & billing",
+      "id": "process:Claims submission & billing"
+    },
+    {
+      "type": "rto",
+      "label": "48.0 hours",
+      "id": "rto:Claims submission & billing:48.0"
+    },
+    {
+      "type": "process",
+      "label": "Payment collection (POS)",
+      "id": "process:Payment collection (POS)"
+    },
+    {
+      "type": "rto",
+      "label": "24.0 hours",
+      "id": "rto:Payment collection (POS):24.0"
+    },
+    {
+      "type": "process",
+      "label": "HIPAA incident handling",
+      "id": "process:HIPAA incident handling"
+    },
+    {
+      "type": "rto",
+      "label": "2.0 hours",
+      "id": "rto:HIPAA incident handling:2.0"
+    },
+    {
+      "type": "process",
+      "label": "Patient communications during disruptions",
+      "id": "process:Patient communications during disruptions"
+    },
+    {
+      "type": "rto",
+      "label": "4.0 hours",
+      "id": "rto:Patient communications during disruptions:4.0"
+    },
+    {
+      "type": "process",
+      "label": "Website/Google listing updates",
+      "id": "process:Website/Google listing updates"
+    },
+    {
+      "type": "rto",
+      "label": "72.0 hours",
+      "id": "rto:Website/Google listing updates:72.0"
+    },
+    {
+      "type": "application",
+      "label": "EHR (cloud)",
+      "id": "application:EHR (cloud)"
+    },
+    {
+      "type": "rpo",
+      "label": "1.0 hours",
+      "id": "rpo:EHR (cloud):1.0"
+    },
+    {
+      "type": "application",
+      "label": "Scheduling / Patient Portal",
+      "id": "application:Scheduling / Patient Portal"
+    },
+    {
+      "type": "rpo",
+      "label": "4.0 hours",
+      "id": "rpo:Scheduling / Patient Portal:4.0"
+    },
+    {
+      "type": "application",
+      "label": "Email/Collaboration (Microsoft 365)",
+      "id": "application:Email/Collaboration (Microsoft 365)"
+    },
+    {
+      "type": "rpo",
+      "label": "4.0 hours",
+      "id": "rpo:Email/Collaboration (Microsoft 365):4.0"
+    },
+    {
+      "type": "application",
+      "label": "Clinic file repository (SharePoint + local NAS)",
+      "id": "application:Clinic file repository (SharePoint + local NAS)"
+    },
+    {
+      "type": "rpo",
+      "label": "2.0 hours",
+      "id": "rpo:Clinic file repository (SharePoint + local NAS):2.0"
+    },
+    {
+      "type": "application",
+      "label": "Network/Wi-Fi configuration",
+      "id": "application:Network/Wi-Fi configuration"
+    },
+    {
+      "type": "rpo",
+      "label": "24.0 hours",
+      "id": "rpo:Network/Wi-Fi configuration:24.0"
+    },
+    {
+      "type": "application",
+      "label": "Payment terminal system (POS)",
+      "id": "application:Payment terminal system (POS)"
+    },
+    {
+      "type": "rpo",
+      "label": "24.0 hours",
+      "id": "rpo:Payment terminal system (POS):24.0"
+    },
+    {
+      "type": "supplier",
+      "label": "Medical supplies distributor",
+      "id": "supplier:Medical supplies distributor"
+    },
+    {
+      "type": "supplier",
+      "label": "Lab courier / reference lab",
+      "id": "supplier:Lab courier / reference lab"
+    },
+    {
+      "type": "supplier",
+      "label": "Internet provider",
+      "id": "supplier:Internet provider"
+    },
+    {
+      "type": "supplier",
+      "label": "EHR vendor support",
+      "id": "supplier:EHR vendor support"
+    },
+    {
+      "type": "supplier",
+      "label": "Waste disposal (biohazard)",
+      "id": "supplier:Waste disposal (biohazard)"
+    },
+    {
+      "type": "supplier",
+      "label": "HVAC maintenance",
+      "id": "supplier:HVAC maintenance"
+    },
+    {
+      "type": "supplier",
+      "label": "Payroll provider",
+      "id": "supplier:Payroll provider"
+    },
+    {
+      "type": "risk",
+      "label": "Facility continuity disruption",
+      "id": "risk:Facility continuity disruption"
+    },
+    {
+      "type": "pillar",
+      "label": "Facility",
+      "id": "pillar:Facility"
+    },
+    {
+      "type": "insurance_line",
+      "label": "Property",
+      "id": "insurance:Property"
+    },
+    {
+      "type": "control",
+      "label": "Validate alternate workplace, utility dependency controls, and equipment redundancy.",
+      "id": "control:Validate alternate workplace, utility dependency controls, and equipment redunda"
+    },
+    {
+      "type": "risk",
+      "label": "Supplier disruption: Medical supplies distributor",
+      "id": "risk:Supplier disruption: Medical supplies distributor"
+    },
+    {
+      "type": "pillar",
+      "label": "Business",
+      "id": "pillar:Business"
+    },
+    {
+      "type": "insurance_line",
+      "label": "Business Interruption",
+      "id": "insurance:Business Interruption"
+    },
+    {
+      "type": "control",
+      "label": "Document backup supplier, escalation contacts, and restoration commitments.",
+      "id": "control:Document backup supplier, escalation contacts, and restoration commitments."
+    },
+    {
+      "type": "risk",
+      "label": "Supplier disruption: Internet provider",
+      "id": "risk:Supplier disruption: Internet provider"
+    },
+    {
+      "type": "risk",
+      "label": "Supplier disruption: Lab courier / reference lab",
+      "id": "risk:Supplier disruption: Lab courier / reference lab"
+    },
+    {
+      "type": "risk",
+      "label": "Business continuity disruption",
+      "id": "risk:Business continuity disruption"
+    },
+    {
+      "type": "control",
+      "label": "Document process-level recovery procedures, manual workarounds, and supplier alternatives.",
+      "id": "control:Document process-level recovery procedures, manual workarounds, and supplier alt"
+    },
+    {
+      "type": "risk",
+      "label": "Employee continuity disruption",
+      "id": "risk:Employee continuity disruption"
+    },
+    {
+      "type": "pillar",
+      "label": "Employee",
+      "id": "pillar:Employee"
+    },
+    {
+      "type": "insurance_line",
+      "label": "Workers Comp",
+      "id": "insurance:Workers Comp"
+    },
+    {
+      "type": "control",
+      "label": "Confirm incident roles, alternates, notification procedures, and exercise evidence.",
+      "id": "control:Confirm incident roles, alternates, notification procedures, and exercise eviden"
+    },
+    {
+      "type": "risk",
+      "label": "Cyber continuity disruption",
+      "id": "risk:Cyber continuity disruption"
+    },
+    {
+      "type": "pillar",
+      "label": "Cyber",
+      "id": "pillar:Cyber"
+    },
+    {
+      "type": "insurance_line",
+      "label": "Cyber",
+      "id": "insurance:Cyber"
+    },
+    {
+      "type": "control",
+      "label": "Document backup frequency, restore testing, RTO/RPO alignment, and cyber outage workflow.",
+      "id": "control:Document backup frequency, restore testing, RTO/RPO alignment, and cyber outage "
+    },
+    {
+      "type": "score",
+      "label": "Business 99.07",
+      "id": "score:Business:99.07"
+    },
+    {
+      "type": "score",
+      "label": "Facility 65.0",
+      "id": "score:Facility:65.0"
+    },
+    {
+      "type": "score",
+      "label": "Employee 96.4",
+      "id": "score:Employee:96.4"
+    },
+    {
+      "type": "score",
+      "label": "Cyber 89.67",
+      "id": "score:Cyber:89.67"
+    },
+    {
+      "type": "standard_clause",
+      "label": "ISO 22301 8.4.1",
+      "alignment": "Business continuity plans and procedures should be documented, actionable, and maintained.",
+      "id": "standard:ISO 22301:8.4.1"
+    },
+    {
+      "type": "standard_clause",
+      "label": "ISO 22301 8.4.2",
+      "alignment": "Response structure, roles, warning, communication, activation, and documented information should be clear.",
+      "id": "standard:ISO 22301:8.4.2"
+    },
+    {
+      "type": "standard_clause",
+      "label": "DRI Professional Practices Program lifecycle",
+      "alignment": "Risk assessment, BIA, strategy, response, plan development, awareness, exercise/testing, and crisis communications should be evidenced.",
+      "id": "standard:DRI Professional Practices:Program lifecycle"
+    },
+    {
+      "type": "standard_context",
+      "label": "ISO 22301 Unique Knowledge Base.docx - 8.4.4 Business continuity plans\n8.4.4.1 The organization is required to document and maintain continuity plans and procedures that guide tea",
+      "score": "0.464",
+      "id": "standard_context:ISO 22301 Unique Knowledge Base.docx:8.4.4 Business continuity plans\n8.4.4.1 The organization is required to document and maintain continuity plans and procedures that guide tea"
+    },
+    {
+      "type": "standard_context",
+      "label": "ISO 22301 Unique Knowledge Base.docx - 3.11 documented information\nInformation the organization is required to control and maintain, together with the medium on which it is held.\n",
+      "score": "0.272",
+      "id": "standard_context:ISO 22301 Unique Knowledge Base.docx:3.11 documented information\nInformation the organization is required to control and maintain, together with the medium on which it is held.\n"
+    },
+    {
+      "type": "standard_context",
+      "label": "ISO 22301 Unique Knowledge Base.docx - 10.2 Continual improvement\nThe organization is required to continually improve the BCMS\u2019s suitability, adequacy, and effectiveness using qua",
+      "score": "0.267",
+      "id": "standard_context:ISO 22301 Unique Knowledge Base.docx:10.2 Continual improvement\nThe organization is required to continually improve the BCMS\u2019s suitability, adequacy, and effectiveness using qua"
+    },
+    {
+      "type": "standard_context",
+      "label": "ISO 22301 Unique Knowledge Base.docx - ISO 22301 Unique Knowledge Base",
+      "score": "0.244",
+      "id": "standard_context:ISO 22301 Unique Knowledge Base.docx:ISO 22301 Unique Knowledge Base"
+    },
+    {
+      "type": "standard_context",
+      "label": "DRI 10 Professional Practices Unique Knowledge Base.docx - DRI 10 Professional Practices Unique Knowledge Base",
+      "score": "0.182",
+      "id": "standard_context:DRI 10 Professional Practices Unique Knowledge Base.docx:DRI 10 Professional Practices Unique Knowledge Base"
+    }
+  ],
+  "edges": [
+    {
+      "label": "HAS_PROCESS",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "process:Patient triage & care delivery",
+      "key": 0
+    },
+    {
+      "label": "HAS_PROCESS",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "process:Appointment scheduling & patient check-in",
+      "key": 0
+    },
+    {
+      "label": "HAS_PROCESS",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "process:EHR access & clinical documentation",
+      "key": 0
+    },
+    {
+      "label": "HAS_PROCESS",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "process:E-prescribing",
+      "key": 0
+    },
+    {
+      "label": "HAS_PROCESS",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "process:Claims submission & billing",
+      "key": 0
+    },
+    {
+      "label": "HAS_PROCESS",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "process:Payment collection (POS)",
+      "key": 0
+    },
+    {
+      "label": "HAS_PROCESS",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "process:HIPAA incident handling",
+      "key": 0
+    },
+    {
+      "label": "HAS_PROCESS",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "process:Patient communications during disruptions",
+      "key": 0
+    },
+    {
+      "label": "HAS_PROCESS",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "process:Website/Google listing updates",
+      "key": 0
+    },
+    {
+      "label": "USES_APPLICATION",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "application:EHR (cloud)",
+      "key": 0
+    },
+    {
+      "label": "USES_APPLICATION",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "application:Scheduling / Patient Portal",
+      "key": 0
+    },
+    {
+      "label": "USES_APPLICATION",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "application:Email/Collaboration (Microsoft 365)",
+      "key": 0
+    },
+    {
+      "label": "USES_APPLICATION",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "application:Clinic file repository (SharePoint + local NAS)",
+      "key": 0
+    },
+    {
+      "label": "USES_APPLICATION",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "application:Network/Wi-Fi configuration",
+      "key": 0
+    },
+    {
+      "label": "USES_APPLICATION",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "application:Payment terminal system (POS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "supplier:Medical supplies distributor",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "supplier:Lab courier / reference lab",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "supplier:Internet provider",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "supplier:EHR vendor support",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "supplier:Waste disposal (biohazard)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "supplier:HVAC maintenance",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "company:lakeside-family-care-diagnostics-demo",
+      "target": "supplier:Payroll provider",
+      "key": 0
+    },
+    {
+      "label": "HAS_RTO",
+      "source": "process:Patient triage & care delivery",
+      "target": "rto:Patient triage & care delivery:2.0",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient triage & care delivery",
+      "target": "application:EHR (cloud)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient triage & care delivery",
+      "target": "application:Scheduling / Patient Portal",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient triage & care delivery",
+      "target": "application:Email/Collaboration (Microsoft 365)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient triage & care delivery",
+      "target": "application:Clinic file repository (SharePoint + local NAS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient triage & care delivery",
+      "target": "application:Network/Wi-Fi configuration",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient triage & care delivery",
+      "target": "application:Payment terminal system (POS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient triage & care delivery",
+      "target": "supplier:Medical supplies distributor",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient triage & care delivery",
+      "target": "supplier:Lab courier / reference lab",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient triage & care delivery",
+      "target": "supplier:Internet provider",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient triage & care delivery",
+      "target": "supplier:EHR vendor support",
+      "key": 0
+    },
+    {
+      "label": "HAS_RTO",
+      "source": "process:Appointment scheduling & patient check-in",
+      "target": "rto:Appointment scheduling & patient check-in:4.0",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Appointment scheduling & patient check-in",
+      "target": "application:EHR (cloud)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Appointment scheduling & patient check-in",
+      "target": "application:Scheduling / Patient Portal",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Appointment scheduling & patient check-in",
+      "target": "application:Email/Collaboration (Microsoft 365)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Appointment scheduling & patient check-in",
+      "target": "application:Clinic file repository (SharePoint + local NAS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Appointment scheduling & patient check-in",
+      "target": "application:Network/Wi-Fi configuration",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Appointment scheduling & patient check-in",
+      "target": "application:Payment terminal system (POS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Appointment scheduling & patient check-in",
+      "target": "supplier:Medical supplies distributor",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Appointment scheduling & patient check-in",
+      "target": "supplier:Lab courier / reference lab",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Appointment scheduling & patient check-in",
+      "target": "supplier:Internet provider",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Appointment scheduling & patient check-in",
+      "target": "supplier:EHR vendor support",
+      "key": 0
+    },
+    {
+      "label": "HAS_RTO",
+      "source": "process:EHR access & clinical documentation",
+      "target": "rto:EHR access & clinical documentation:4.0",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:EHR access & clinical documentation",
+      "target": "application:EHR (cloud)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:EHR access & clinical documentation",
+      "target": "application:Scheduling / Patient Portal",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:EHR access & clinical documentation",
+      "target": "application:Email/Collaboration (Microsoft 365)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:EHR access & clinical documentation",
+      "target": "application:Clinic file repository (SharePoint + local NAS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:EHR access & clinical documentation",
+      "target": "application:Network/Wi-Fi configuration",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:EHR access & clinical documentation",
+      "target": "application:Payment terminal system (POS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:EHR access & clinical documentation",
+      "target": "supplier:Medical supplies distributor",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:EHR access & clinical documentation",
+      "target": "supplier:Lab courier / reference lab",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:EHR access & clinical documentation",
+      "target": "supplier:Internet provider",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:EHR access & clinical documentation",
+      "target": "supplier:EHR vendor support",
+      "key": 0
+    },
+    {
+      "label": "HAS_RTO",
+      "source": "process:E-prescribing",
+      "target": "rto:E-prescribing:4.0",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:E-prescribing",
+      "target": "application:EHR (cloud)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:E-prescribing",
+      "target": "application:Scheduling / Patient Portal",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:E-prescribing",
+      "target": "application:Email/Collaboration (Microsoft 365)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:E-prescribing",
+      "target": "application:Clinic file repository (SharePoint + local NAS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:E-prescribing",
+      "target": "application:Network/Wi-Fi configuration",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:E-prescribing",
+      "target": "application:Payment terminal system (POS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:E-prescribing",
+      "target": "supplier:Medical supplies distributor",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:E-prescribing",
+      "target": "supplier:Lab courier / reference lab",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:E-prescribing",
+      "target": "supplier:Internet provider",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:E-prescribing",
+      "target": "supplier:EHR vendor support",
+      "key": 0
+    },
+    {
+      "label": "HAS_RTO",
+      "source": "process:Claims submission & billing",
+      "target": "rto:Claims submission & billing:48.0",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Claims submission & billing",
+      "target": "application:EHR (cloud)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Claims submission & billing",
+      "target": "application:Scheduling / Patient Portal",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Claims submission & billing",
+      "target": "application:Email/Collaboration (Microsoft 365)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Claims submission & billing",
+      "target": "application:Clinic file repository (SharePoint + local NAS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Claims submission & billing",
+      "target": "application:Network/Wi-Fi configuration",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Claims submission & billing",
+      "target": "application:Payment terminal system (POS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Claims submission & billing",
+      "target": "supplier:Medical supplies distributor",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Claims submission & billing",
+      "target": "supplier:Lab courier / reference lab",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Claims submission & billing",
+      "target": "supplier:Internet provider",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Claims submission & billing",
+      "target": "supplier:EHR vendor support",
+      "key": 0
+    },
+    {
+      "label": "HAS_RTO",
+      "source": "process:Payment collection (POS)",
+      "target": "rto:Payment collection (POS):24.0",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Payment collection (POS)",
+      "target": "application:EHR (cloud)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Payment collection (POS)",
+      "target": "application:Scheduling / Patient Portal",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Payment collection (POS)",
+      "target": "application:Email/Collaboration (Microsoft 365)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Payment collection (POS)",
+      "target": "application:Clinic file repository (SharePoint + local NAS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Payment collection (POS)",
+      "target": "application:Network/Wi-Fi configuration",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Payment collection (POS)",
+      "target": "application:Payment terminal system (POS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Payment collection (POS)",
+      "target": "supplier:Medical supplies distributor",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Payment collection (POS)",
+      "target": "supplier:Lab courier / reference lab",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Payment collection (POS)",
+      "target": "supplier:Internet provider",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Payment collection (POS)",
+      "target": "supplier:EHR vendor support",
+      "key": 0
+    },
+    {
+      "label": "HAS_RTO",
+      "source": "process:HIPAA incident handling",
+      "target": "rto:HIPAA incident handling:2.0",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:HIPAA incident handling",
+      "target": "application:EHR (cloud)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:HIPAA incident handling",
+      "target": "application:Scheduling / Patient Portal",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:HIPAA incident handling",
+      "target": "application:Email/Collaboration (Microsoft 365)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:HIPAA incident handling",
+      "target": "application:Clinic file repository (SharePoint + local NAS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:HIPAA incident handling",
+      "target": "application:Network/Wi-Fi configuration",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:HIPAA incident handling",
+      "target": "application:Payment terminal system (POS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:HIPAA incident handling",
+      "target": "supplier:Medical supplies distributor",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:HIPAA incident handling",
+      "target": "supplier:Lab courier / reference lab",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:HIPAA incident handling",
+      "target": "supplier:Internet provider",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:HIPAA incident handling",
+      "target": "supplier:EHR vendor support",
+      "key": 0
+    },
+    {
+      "label": "HAS_RTO",
+      "source": "process:Patient communications during disruptions",
+      "target": "rto:Patient communications during disruptions:4.0",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient communications during disruptions",
+      "target": "application:EHR (cloud)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient communications during disruptions",
+      "target": "application:Scheduling / Patient Portal",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient communications during disruptions",
+      "target": "application:Email/Collaboration (Microsoft 365)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient communications during disruptions",
+      "target": "application:Clinic file repository (SharePoint + local NAS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient communications during disruptions",
+      "target": "application:Network/Wi-Fi configuration",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient communications during disruptions",
+      "target": "application:Payment terminal system (POS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient communications during disruptions",
+      "target": "supplier:Medical supplies distributor",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient communications during disruptions",
+      "target": "supplier:Lab courier / reference lab",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient communications during disruptions",
+      "target": "supplier:Internet provider",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Patient communications during disruptions",
+      "target": "supplier:EHR vendor support",
+      "key": 0
+    },
+    {
+      "label": "HAS_RTO",
+      "source": "process:Website/Google listing updates",
+      "target": "rto:Website/Google listing updates:72.0",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Website/Google listing updates",
+      "target": "application:EHR (cloud)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Website/Google listing updates",
+      "target": "application:Scheduling / Patient Portal",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Website/Google listing updates",
+      "target": "application:Email/Collaboration (Microsoft 365)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Website/Google listing updates",
+      "target": "application:Clinic file repository (SharePoint + local NAS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Website/Google listing updates",
+      "target": "application:Network/Wi-Fi configuration",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Website/Google listing updates",
+      "target": "application:Payment terminal system (POS)",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Website/Google listing updates",
+      "target": "supplier:Medical supplies distributor",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Website/Google listing updates",
+      "target": "supplier:Lab courier / reference lab",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Website/Google listing updates",
+      "target": "supplier:Internet provider",
+      "key": 0
+    },
+    {
+      "label": "DEPENDS_ON",
+      "source": "process:Website/Google listing updates",
+      "target": "supplier:EHR vendor support",
+      "key": 0
+    },
+    {
+      "label": "HAS_RPO",
+      "source": "application:EHR (cloud)",
+      "target": "rpo:EHR (cloud):1.0",
+      "key": 0
+    },
+    {
+      "label": "HAS_RPO",
+      "source": "application:Scheduling / Patient Portal",
+      "target": "rpo:Scheduling / Patient Portal:4.0",
+      "key": 0
+    },
+    {
+      "label": "HAS_RPO",
+      "source": "application:Email/Collaboration (Microsoft 365)",
+      "target": "rpo:Email/Collaboration (Microsoft 365):4.0",
+      "key": 0
+    },
+    {
+      "label": "HAS_RPO",
+      "source": "application:Clinic file repository (SharePoint + local NAS)",
+      "target": "rpo:Clinic file repository (SharePoint + local NAS):2.0",
+      "key": 0
+    },
+    {
+      "label": "HAS_RPO",
+      "source": "application:Network/Wi-Fi configuration",
+      "target": "rpo:Network/Wi-Fi configuration:24.0",
+      "key": 0
+    },
+    {
+      "label": "HAS_RPO",
+      "source": "application:Payment terminal system (POS)",
+      "target": "rpo:Payment terminal system (POS):24.0",
+      "key": 0
+    },
+    {
+      "label": "AFFECTS",
+      "source": "risk:Facility continuity disruption",
+      "target": "pillar:Facility",
+      "key": 0
+    },
+    {
+      "label": "HAS_RECOMMENDED_CONTROL",
+      "source": "risk:Facility continuity disruption",
+      "target": "control:Validate alternate workplace, utility dependency controls, and equipment redunda",
+      "key": 0
+    },
+    {
+      "label": "HAS_SCORE",
+      "source": "pillar:Facility",
+      "target": "score:Facility:65.0",
+      "key": 0
+    },
+    {
+      "label": "MITIGATES",
+      "source": "control:Validate alternate workplace, utility dependency controls, and equipment redunda",
+      "target": "risk:Facility continuity disruption",
+      "key": 0
+    },
+    {
+      "label": "AFFECTS",
+      "source": "risk:Supplier disruption: Medical supplies distributor",
+      "target": "pillar:Business",
+      "key": 0
+    },
+    {
+      "label": "HAS_RECOMMENDED_CONTROL",
+      "source": "risk:Supplier disruption: Medical supplies distributor",
+      "target": "control:Document backup supplier, escalation contacts, and restoration commitments.",
+      "key": 0
+    },
+    {
+      "label": "HAS_SCORE",
+      "source": "pillar:Business",
+      "target": "score:Business:99.07",
+      "key": 0
+    },
+    {
+      "label": "MITIGATES",
+      "source": "control:Document backup supplier, escalation contacts, and restoration commitments.",
+      "target": "risk:Supplier disruption: Medical supplies distributor",
+      "key": 0
+    },
+    {
+      "label": "MITIGATES",
+      "source": "control:Document backup supplier, escalation contacts, and restoration commitments.",
+      "target": "risk:Supplier disruption: Internet provider",
+      "key": 0
+    },
+    {
+      "label": "MITIGATES",
+      "source": "control:Document backup supplier, escalation contacts, and restoration commitments.",
+      "target": "risk:Supplier disruption: Lab courier / reference lab",
+      "key": 0
+    },
+    {
+      "label": "AFFECTS",
+      "source": "risk:Supplier disruption: Internet provider",
+      "target": "pillar:Business",
+      "key": 0
+    },
+    {
+      "label": "HAS_RECOMMENDED_CONTROL",
+      "source": "risk:Supplier disruption: Internet provider",
+      "target": "control:Document backup supplier, escalation contacts, and restoration commitments.",
+      "key": 0
+    },
+    {
+      "label": "AFFECTS",
+      "source": "risk:Supplier disruption: Lab courier / reference lab",
+      "target": "pillar:Business",
+      "key": 0
+    },
+    {
+      "label": "HAS_RECOMMENDED_CONTROL",
+      "source": "risk:Supplier disruption: Lab courier / reference lab",
+      "target": "control:Document backup supplier, escalation contacts, and restoration commitments.",
+      "key": 0
+    },
+    {
+      "label": "AFFECTS",
+      "source": "risk:Business continuity disruption",
+      "target": "pillar:Business",
+      "key": 0
+    },
+    {
+      "label": "HAS_RECOMMENDED_CONTROL",
+      "source": "risk:Business continuity disruption",
+      "target": "control:Document process-level recovery procedures, manual workarounds, and supplier alt",
+      "key": 0
+    },
+    {
+      "label": "MITIGATES",
+      "source": "control:Document process-level recovery procedures, manual workarounds, and supplier alt",
+      "target": "risk:Business continuity disruption",
+      "key": 0
+    },
+    {
+      "label": "AFFECTS",
+      "source": "risk:Employee continuity disruption",
+      "target": "pillar:Employee",
+      "key": 0
+    },
+    {
+      "label": "HAS_RECOMMENDED_CONTROL",
+      "source": "risk:Employee continuity disruption",
+      "target": "control:Confirm incident roles, alternates, notification procedures, and exercise eviden",
+      "key": 0
+    },
+    {
+      "label": "HAS_SCORE",
+      "source": "pillar:Employee",
+      "target": "score:Employee:96.4",
+      "key": 0
+    },
+    {
+      "label": "MITIGATES",
+      "source": "control:Confirm incident roles, alternates, notification procedures, and exercise eviden",
+      "target": "risk:Employee continuity disruption",
+      "key": 0
+    },
+    {
+      "label": "AFFECTS",
+      "source": "risk:Cyber continuity disruption",
+      "target": "pillar:Cyber",
+      "key": 0
+    },
+    {
+      "label": "HAS_RECOMMENDED_CONTROL",
+      "source": "risk:Cyber continuity disruption",
+      "target": "control:Document backup frequency, restore testing, RTO/RPO alignment, and cyber outage ",
+      "key": 0
+    },
+    {
+      "label": "HAS_SCORE",
+      "source": "pillar:Cyber",
+      "target": "score:Cyber:89.67",
+      "key": 0
+    },
+    {
+      "label": "MITIGATES",
+      "source": "control:Document backup frequency, restore testing, RTO/RPO alignment, and cyber outage ",
+      "target": "risk:Cyber continuity disruption",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS",
+      "source": "score:Business:99.07",
+      "target": "insurance:Business Interruption",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS",
+      "source": "score:Facility:65.0",
+      "target": "insurance:Property",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS",
+      "source": "score:Employee:96.4",
+      "target": "insurance:Workers Comp",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS",
+      "source": "score:Cyber:89.67",
+      "target": "insurance:Cyber",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS_EVIDENCE",
+      "source": "standard:ISO 22301:8.4.1",
+      "target": "company:lakeside-family-care-diagnostics-demo",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS_EVIDENCE",
+      "source": "standard:ISO 22301:8.4.2",
+      "target": "company:lakeside-family-care-diagnostics-demo",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS_EVIDENCE",
+      "source": "standard:DRI Professional Practices:Program lifecycle",
+      "target": "company:lakeside-family-care-diagnostics-demo",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS_EVIDENCE",
+      "source": "standard_context:ISO 22301 Unique Knowledge Base.docx:8.4.4 Business continuity plans\n8.4.4.1 The organization is required to document and maintain continuity plans and procedures that guide tea",
+      "target": "company:lakeside-family-care-diagnostics-demo",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS_EVIDENCE",
+      "source": "standard_context:ISO 22301 Unique Knowledge Base.docx:3.11 documented information\nInformation the organization is required to control and maintain, together with the medium on which it is held.\n",
+      "target": "company:lakeside-family-care-diagnostics-demo",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS_EVIDENCE",
+      "source": "standard_context:ISO 22301 Unique Knowledge Base.docx:10.2 Continual improvement\nThe organization is required to continually improve the BCMS\u2019s suitability, adequacy, and effectiveness using qua",
+      "target": "company:lakeside-family-care-diagnostics-demo",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS_EVIDENCE",
+      "source": "standard_context:ISO 22301 Unique Knowledge Base.docx:ISO 22301 Unique Knowledge Base",
+      "target": "company:lakeside-family-care-diagnostics-demo",
+      "key": 0
+    },
+    {
+      "label": "SUPPORTS_EVIDENCE",
+      "source": "standard_context:DRI 10 Professional Practices Unique Knowledge Base.docx:DRI 10 Professional Practices Unique Knowledge Base",
+      "target": "company:lakeside-family-care-diagnostics-demo",
+      "key": 0
+    }
+  ]
+}

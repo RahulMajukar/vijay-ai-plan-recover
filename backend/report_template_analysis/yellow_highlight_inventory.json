@@ -1,0 +1,1215 @@
+{
+  "template_path": "C:\\Users\\HackifyTech\\Desktop\\DesktopBkup\\vijay\\code\\ai\\data\\templates\\Report - InsuraCast Evidence Package.docx",
+  "item_count": 60,
+  "items": [
+    {
+      "section_name": "Business Profile",
+      "location_type": "paragraph",
+      "location": "paragraph[12]",
+      "paragraph_index": 12,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        2,
+        3,
+        6
+      ],
+      "existing_highlighted_text": "Syracuse Precision Components LLC, Syracuse, NY\nSingle-site manufacturer, $25M annual revenue, weekday operations (250 operating days). This summary reflects illustrative outputs from Plan & Recover data fields aligned to ISO 22301 and DRI Professional Practices, translated into underwriting-relevant indicators across disruption likelihood, loss size and duration, and operational discipline.",
+      "replacement_type": "business_profile",
+      "source_data_needed": [
+        "Essentials JSON company profile",
+        "Essentials JSON location",
+        "Essentials JSON services"
+      ],
+      "generation_method": "Deterministic profile paragraph from selected client JSON."
+    },
+    {
+      "section_name": "Program Overview",
+      "location_type": "paragraph",
+      "location": "paragraph[15]",
+      "paragraph_index": 15,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0,
+        1,
+        2
+      ],
+      "existing_highlighted_text": "Overall, the program evidence supports a view that the insured has meaningful continuity capability for common disruptions, with the primary residual exposure concentrated in single-site operational dependency on power and plant-wide utilities, and in single-point equipment and supplier constraints. Loss severity is expected to be moderate for sub-day events, but material for multi-day outages, driven by business income loss acceleration and extra expense required to recover service levels and retain customers.",
+      "replacement_type": "business_profile",
+      "source_data_needed": [
+        "Essentials JSON company profile",
+        "Essentials JSON location",
+        "Essentials JSON services"
+      ],
+      "generation_method": "Deterministic profile paragraph from selected client JSON."
+    },
+    {
+      "section_name": "Underwriter Insights",
+      "location_type": "paragraph",
+      "location": "paragraph[29]",
+      "paragraph_index": 29,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0,
+        1,
+        2
+      ],
+      "existing_highlighted_text": "The highest residual risk concentration sits in power dependency and single-site production constraints, meaning the potential insured loss drivers are full production stoppage and delayed restoration from utility and plant-wide utility failures (especially compressed air).",
+      "replacement_type": "business_profile",
+      "source_data_needed": [
+        "Essentials JSON company profile",
+        "Essentials JSON location",
+        "Essentials JSON services"
+      ],
+      "generation_method": "Deterministic profile paragraph from selected client JSON."
+    },
+    {
+      "section_name": "Underwriter Insights",
+      "location_type": "paragraph",
+      "location": "paragraph[30]",
+      "paragraph_index": 30,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Cyber is a credible trigger, but loss is more likely to manifest as operational disruption and shipping/billing friction rather than physical damage, because critical systems have backups and defined recovery targets.",
+      "replacement_type": "carrier_facing_narrative",
+      "source_data_needed": [
+        "Essentials JSON",
+        "Scoring output",
+        "ISO 22301 context",
+        "DRI Professional Practices context"
+      ],
+      "generation_method": "Report-agent generated narrative constrained to supplied evidence and deterministic scores."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[36]",
+      "paragraph_index": 36,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        2
+      ],
+      "existing_highlighted_text": "$25M revenue, 250 operating days \u2192 $100k revenue/day. Contribution margin proxy 35% \u2192 $35k gross profit/day at risk.",
+      "replacement_type": "loss_size_duration_narrative",
+      "source_data_needed": [
+        "Essentials JSON RTO/RPO",
+        "Risk registry",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Deterministic narrative using RTO, RPO, dependency, and residual-risk evidence."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[38]",
+      "paragraph_index": 38,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Production line operations: RTO 1 day (financial and operational impact rated Critical)",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[39]",
+      "paragraph_index": 39,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Quality control and release: RTO 1 day",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[40]",
+      "paragraph_index": 40,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Customer order management: RTO 1 day",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[41]",
+      "paragraph_index": 41,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Shipping and logistics: RTO 2 days",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[42]",
+      "paragraph_index": 42,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Procurement/receiving: RTO 3 days",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[43]",
+      "paragraph_index": 43,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "General Ledger: RTO 5 days",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[45]",
+      "paragraph_index": 45,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "ERP: RTO 8 hours, RPO 4 hours",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[46]",
+      "paragraph_index": 46,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Microsoft 365: RTO 4 hours, RPO Immediate",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[47]",
+      "paragraph_index": 47,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "CAD/CAM repository: RTO 1 day, RPO 8 hours",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[48]",
+      "paragraph_index": 48,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Quality records: RTO 1 day, RPO 4 hours",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[49]",
+      "paragraph_index": 49,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Shipping labels/carrier tools: RTO 8 hours, RPO 2 hours",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[50]",
+      "paragraph_index": 50,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        1
+      ],
+      "existing_highlighted_text": "Production line (RTO 1 day)",
+      "replacement_type": "critical_process_or_recovery_target",
+      "source_data_needed": [
+        "Essentials JSON critical processes",
+        "Essentials JSON application RTO/RPO",
+        "Excel BCP options"
+      ],
+      "generation_method": "Deterministic line-item replacement from process and application recovery targets."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[51]",
+      "paragraph_index": 51,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "4\u20138 hours: manageable backlog, limited BI exposure, modest overtime",
+      "replacement_type": "loss_size_duration_narrative",
+      "source_data_needed": [
+        "Essentials JSON RTO/RPO",
+        "Risk registry",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Deterministic narrative using RTO, RPO, dependency, and residual-risk evidence."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[52]",
+      "paragraph_index": 52,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "1 day: meaningful BI exposure begins (approximately $35k GP at risk) plus expediting",
+      "replacement_type": "loss_size_duration_narrative",
+      "source_data_needed": [
+        "Essentials JSON RTO/RPO",
+        "Risk registry",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Deterministic narrative using RTO, RPO, dependency, and residual-risk evidence."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[53]",
+      "paragraph_index": 53,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "2\u20133 days: severity accelerates from missed ship windows (approximately $70k\u2013$105k GP at risk) and extra expense from overtime, outsourcing, and premium freight",
+      "replacement_type": "loss_size_duration_narrative",
+      "source_data_needed": [
+        "Essentials JSON RTO/RPO",
+        "Risk registry",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Deterministic narrative using RTO, RPO, dependency, and residual-risk evidence."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[54]",
+      "paragraph_index": 54,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "5 days: elevated risk of cancellations, contractual penalties, and restart quality losses (approximately $175k GP at risk, plus material extra expense)",
+      "replacement_type": "loss_size_duration_narrative",
+      "source_data_needed": [
+        "Essentials JSON RTO/RPO",
+        "Risk registry",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Deterministic narrative using RTO, RPO, dependency, and residual-risk evidence."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[56]",
+      "paragraph_index": 56,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Utility restoration time (power), plus electrical reset and safe restart sequencing",
+      "replacement_type": "loss_size_duration_narrative",
+      "source_data_needed": [
+        "Essentials JSON RTO/RPO",
+        "Risk registry",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Deterministic narrative using RTO, RPO, dependency, and residual-risk evidence."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[57]",
+      "paragraph_index": 57,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Restoration of plant-wide utilities (compressed air) that can halt all production even if machines are intact",
+      "replacement_type": "loss_size_duration_narrative",
+      "source_data_needed": [
+        "Essentials JSON RTO/RPO",
+        "Risk registry",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Deterministic narrative using RTO, RPO, dependency, and residual-risk evidence."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[58]",
+      "paragraph_index": 58,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Lead time for specialized machine repair parts and vendor availability",
+      "replacement_type": "loss_size_duration_narrative",
+      "source_data_needed": [
+        "Essentials JSON RTO/RPO",
+        "Risk registry",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Deterministic narrative using RTO, RPO, dependency, and residual-risk evidence."
+    },
+    {
+      "section_name": "Loss Size and Duration",
+      "location_type": "paragraph",
+      "location": "paragraph[59]",
+      "paragraph_index": 59,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Supplier lead times for custom inputs, which can create a second wave of interruption after the facility returns",
+      "replacement_type": "loss_size_duration_narrative",
+      "source_data_needed": [
+        "Essentials JSON RTO/RPO",
+        "Risk registry",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Deterministic narrative using RTO, RPO, dependency, and residual-risk evidence."
+    },
+    {
+      "section_name": "Underwriter Insights",
+      "location_type": "paragraph",
+      "location": "paragraph[61]",
+      "paragraph_index": 61,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "The insured\u2019s loss profile is best characterized as short outages are containable, but multi-day outages become claim-relevant quickly, because production, QC, and order flow all have 1-day recovery targets.",
+      "replacement_type": "business_profile",
+      "source_data_needed": [
+        "Essentials JSON company profile",
+        "Essentials JSON location",
+        "Essentials JSON services"
+      ],
+      "generation_method": "Deterministic profile paragraph from selected client JSON."
+    },
+    {
+      "section_name": "Underwriter Insights",
+      "location_type": "paragraph",
+      "location": "paragraph[62]",
+      "paragraph_index": 62,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "For covered property events, the most likely drivers of severity are extra expense (overtime, expedited freight, temporary outsourcing) and extended restoration when outages cascade from utility failure into equipment and supply constraints.",
+      "replacement_type": "loss_size_duration_narrative",
+      "source_data_needed": [
+        "Essentials JSON RTO/RPO",
+        "Risk registry",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Deterministic narrative using RTO, RPO, dependency, and residual-risk evidence."
+    },
+    {
+      "section_name": "Underwriter Insights",
+      "location_type": "paragraph",
+      "location": "paragraph[71]",
+      "paragraph_index": 71,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "The presence of defined RTO/RPO targets across core systems, plus structured exercises and corrective action closure, indicates a repeatable operating cadence, reducing the likelihood that a small incident becomes a prolonged interruption.",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Underwriter Insights",
+      "location_type": "paragraph",
+      "location": "paragraph[72]",
+      "paragraph_index": 72,
+      "table_index": null,
+      "row_index": null,
+      "column_index": null,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Operational discipline is strongest where the organization practices cross-functional coordination (production, QC, shipping, IT), which is critical for manufacturing claims where restoration is not only \u201cpower back on,\u201d but also \u201cquality released and orders flowing.\u201d",
+      "replacement_type": "loss_size_duration_narrative",
+      "source_data_needed": [
+        "Essentials JSON RTO/RPO",
+        "Risk registry",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Deterministic narrative using RTO, RPO, dependency, and residual-risk evidence."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[0].cell[5]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 0,
+      "column_index": 5,
+      "run_indices": [
+        2,
+        3,
+        4
+      ],
+      "existing_highlighted_text": "[AI driven results]",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[1].cell[0]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 1,
+      "column_index": 0,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Utility power outage (winter grid events)",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[1].cell[1]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 1,
+      "column_index": 1,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "3",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[1].cell[2]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 1,
+      "column_index": 2,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "5",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[1].cell[3]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 1,
+      "column_index": 3,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Yes",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[1].cell[4]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 1,
+      "column_index": 4,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "60",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[1].cell[5]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 1,
+      "column_index": 5,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Single facility, no production-grade generator, compressed air dependency",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[2].cell[0]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 2,
+      "column_index": 0,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Critical machine failure (CNC, laser)",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[2].cell[1]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 2,
+      "column_index": 1,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "4",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[2].cell[2]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 2,
+      "column_index": 2,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "4",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[2].cell[3]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 2,
+      "column_index": 3,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Yes",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[2].cell[4]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 2,
+      "column_index": 4,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "48",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[2].cell[5]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 2,
+      "column_index": 5,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Limited redundancy, long lead repair parts, single-point machines",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[3].cell[0]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 3,
+      "column_index": 0,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Key supplier disruption (specialty steel/tooling)",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[3].cell[1]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 3,
+      "column_index": 1,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "3",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[3].cell[2]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 3,
+      "column_index": 2,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "4",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[3].cell[3]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 3,
+      "column_index": 3,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "No",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[3].cell[4]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 3,
+      "column_index": 4,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "48",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[3].cell[5]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 3,
+      "column_index": 5,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Single-source components, variable lead times, limited safety stock",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[4].cell[0]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 4,
+      "column_index": 0,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Ransomware or ERP outage",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[4].cell[1]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 4,
+      "column_index": 1,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "3",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[4].cell[2]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 4,
+      "column_index": 2,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "5",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[4].cell[3]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 4,
+      "column_index": 3,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Yes",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[4].cell[4]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 4,
+      "column_index": 4,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "45",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[4].cell[5]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 4,
+      "column_index": 5,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Scheduling, shipping, invoicing dependency, recovery complexity under stress",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[5].cell[0]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 5,
+      "column_index": 0,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Severe winter storm (access + transport)",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[5].cell[1]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 5,
+      "column_index": 1,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "4",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[5].cell[2]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 5,
+      "column_index": 2,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "3",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[5].cell[3]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 5,
+      "column_index": 3,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "No",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[5].cell[4]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 5,
+      "column_index": 4,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "36",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    },
+    {
+      "section_name": "Disruption Likelihood",
+      "location_type": "table_cell",
+      "location": "table[0].row[5].cell[5]",
+      "paragraph_index": null,
+      "table_index": 0,
+      "row_index": 5,
+      "column_index": 5,
+      "run_indices": [
+        0
+      ],
+      "existing_highlighted_text": "Workforce availability, carrier disruption, inbound material delays",
+      "replacement_type": "risk_registry_table",
+      "source_data_needed": [
+        "Deterministic scoring output",
+        "Essentials JSON dependencies",
+        "Excel recovery strategies"
+      ],
+      "generation_method": "Populate from calculated risk registry; numeric values are not LLM-generated."
+    }
+  ]
+}

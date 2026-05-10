@@ -1,0 +1,1 @@
+"""InsuraCast BCP backend application."""

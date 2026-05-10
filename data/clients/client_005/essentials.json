@@ -1,0 +1,565 @@
+{
+  "synthetic_demo_note": "Simulated demo client client_005 for InsuraCast BCP/insurance testing. Not a real company.",
+  "schema_version": "carrier_ready_essentials_v1",
+  "client_id": "client_005",
+  "generated_for_testing_date": "2026-05-09",
+  "client_profile": {
+    "company_name": "GreenTrail Outdoor Retail Co. (Demo)",
+    "display_name": "GreenTrail Outdoor Retail Co. (Demo)",
+    "street_address": "To be defined for real client",
+    "city": "Portland",
+    "state": "OR",
+    "zip_code": "97205",
+    "country": "United States",
+    "industry": "Retail / E-commerce",
+    "employees_total": 37,
+    "operating_hours": "Retail store Mon\u2013Sat 10am\u20138pm, e-commerce 24x7",
+    "services": [
+      "Retail sales",
+      "E-commerce order fulfillment",
+      "Inventory management",
+      "Customer service"
+    ],
+    "business_description": "Hybrid retail and e-commerce business with dependency on online storefront, inventory system, payment processing, warehouse fulfillment, and seasonal sales periods.",
+    "continuity_notes": [
+      "E-commerce revenue depends on website, payment, and fulfillment availability",
+      "Inventory accuracy is critical for customer experience",
+      "Seasonal sales periods increase disruption severity"
+    ],
+    "locations": [
+      {
+        "type": "Retail store + small warehouse",
+        "description": "Single store with attached fulfillment space",
+        "multi_site_redundancy": "No full alternate site"
+      }
+    ],
+    "customer_dependency_notes": "Customers expect fast order processing and accurate online inventory; delays may affect reputation and revenue.",
+    "regulatory_or_contractual_notes": [
+      "Payment card security expectations",
+      "Consumer protection obligations",
+      "Supplier and marketplace service terms"
+    ]
+  },
+  "step1_company": {
+    "company_name": "GreenTrail Outdoor Retail Co. (Demo)",
+    "street_address": "To be defined for real client",
+    "city": "Portland",
+    "state": "OR",
+    "zip_code": "97205",
+    "industry": "Retail / E-commerce",
+    "employees_total": 37,
+    "operating_hours": "Retail store Mon\u2013Sat 10am\u20138pm, e-commerce 24x7",
+    "services": [
+      "Retail sales",
+      "E-commerce order fulfillment",
+      "Inventory management",
+      "Customer service"
+    ],
+    "continuity_notes": [
+      "E-commerce revenue depends on website, payment, and fulfillment availability",
+      "Inventory accuracy is critical for customer experience",
+      "Seasonal sales periods increase disruption severity"
+    ]
+  },
+  "report_generation_preferences": {
+    "report_name": "InsuraCast Evidence Package",
+    "primary_audience": "Insurance carrier / underwriter",
+    "primary_objective": "Support underwriting discussions and premium discount request using evidence-based continuity readiness.",
+    "must_include": [
+      "Business profile",
+      "Four-pillar score summary",
+      "Disruption likelihood",
+      "Loss size and duration",
+      "Operational discipline",
+      "Standards alignment",
+      "Risk registry",
+      "Gaps and recommendations",
+      "Premium discount support narrative"
+    ],
+    "do_not_claim": [
+      "Guaranteed premium discount",
+      "ISO certification",
+      "Official third-party certification"
+    ]
+  },
+  "insurance_submission_context": {
+    "target_insurance_lines": [
+      "Cyber",
+      "Business Interruption",
+      "Property",
+      "Workers Compensation",
+      "General Liability"
+    ],
+    "discount_request_positioning": "Use e-commerce recovery readiness, supplier backup options, fulfillment controls, and employee safety procedures to support underwriting discussions.",
+    "carrier_questions_to_answer": [
+      "Can online revenue continue during system outages?",
+      "How quickly can orders ship?",
+      "What controls protect payment and customer data?",
+      "How does the business reduce seasonal BI severity?"
+    ]
+  },
+  "business_impact_financials": {
+    "annual_revenue_usd": 4200000,
+    "operating_days_per_year": 360,
+    "gross_margin_percent": 38,
+    "revenue_per_operating_day_usd": 11667,
+    "gross_profit_per_operating_day_usd": 4433,
+    "business_interruption_limit_usd": "to_be_defined",
+    "extra_expense_limit_usd": "to_be_defined"
+  },
+  "facility_profile": {
+    "site_count": 1,
+    "single_site_dependency": true,
+    "owned_or_leased": "Leased",
+    "backup_power": "No generator documented",
+    "fire_detection": "Building-managed; evidence to be attached",
+    "fire_suppression": "Building-managed; evidence to be attached",
+    "alternate_site": "No alternate fulfillment site documented; carrier pickup rerouting to be explored",
+    "property_carrier_relevance": "Single-site inventory and fulfillment dependency affects property and BI severity."
+  },
+  "employee_safety_and_workforce_profile": {
+    "employee_count": 37,
+    "shift_dependency": "Retail and fulfillment staffing required",
+    "cross_training": "Moderate across retail and fulfillment",
+    "safety_training_frequency": "to_be_defined",
+    "evacuation_plan": "Basic evacuation plan to be documented",
+    "workers_comp_relevance": "Warehouse lifting, packing, slips/trips/falls, and customer-facing work influence workers compensation exposure."
+  },
+  "cyber_and_technology_profile": {
+    "mfa_status": "Enabled for admin users; broader enforcement to be confirmed",
+    "edr_status": "to_be_defined",
+    "backup_restore_test_date": "to_be_defined",
+    "critical_systems": [
+      "E-commerce platform",
+      "Inventory system",
+      "POS",
+      "Shipping label platform"
+    ],
+    "cyber_carrier_relevance": "Online sales, payment acceptance, customer data, and vendor platform dependency are key cyber underwriting concerns."
+  },
+  "business_continuity_program_evidence": {
+    "bc_policy_exists": "partial",
+    "bcp_document_exists": "partial",
+    "last_exercise_date": "to_be_defined",
+    "exercise_type": "Peak-season order disruption tabletop recommended",
+    "corrective_action_tracking": "to_be_defined",
+    "leadership_attestation_available": "to_be_defined",
+    "documented_roles_available": true,
+    "carrier_relevance": "Carriers value evidence that order fulfillment, customer notification, and system outage procedures are tested."
+  },
+  "step2_team_members": [
+    {
+      "name": "Tyler Stone",
+      "role": "Incident Commander / General Manager",
+      "email": "tstone@greentrail-demo.com",
+      "mobile": "+1-503-555-0801",
+      "alternate": {
+        "name": "Ava Martinez",
+        "mobile": "+1-503-555-0802"
+      }
+    },
+    {
+      "name": "Ava Martinez",
+      "role": "E-commerce Lead",
+      "email": "amartinez@greentrail-demo.com",
+      "mobile": "+1-503-555-0802",
+      "alternate": {
+        "name": "Noah Kim",
+        "mobile": "+1-503-555-0803"
+      }
+    },
+    {
+      "name": "Noah Kim",
+      "role": "Inventory & Fulfillment Lead",
+      "email": "nkim@greentrail-demo.com",
+      "mobile": "+1-503-555-0803",
+      "alternate": {
+        "name": "Mia Roberts",
+        "mobile": "+1-503-555-0804"
+      }
+    },
+    {
+      "name": "Mia Roberts",
+      "role": "Facilities & Safety Lead",
+      "email": "mroberts@greentrail-demo.com",
+      "mobile": "+1-503-555-0804",
+      "alternate": {
+        "name": "Tyler Stone",
+        "mobile": "+1-503-555-0801"
+      }
+    },
+    {
+      "name": "Chen Walker",
+      "role": "Customer Communications Lead",
+      "email": "cwalker@greentrail-demo.com",
+      "mobile": "+1-503-555-0805",
+      "alternate": {
+        "name": "Ava Martinez",
+        "mobile": "+1-503-555-0802"
+      }
+    }
+  ],
+  "step3_critical_processes": [
+    {
+      "category": "E-commerce",
+      "process": "Online storefront operations",
+      "criticality": "High",
+      "owner_role": "E-commerce Lead",
+      "target_rto_hours": 2
+    },
+    {
+      "category": "Payments",
+      "process": "Payment processing",
+      "criticality": "High",
+      "owner_role": "E-commerce Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Fulfillment",
+      "process": "Order picking, packing, and shipping",
+      "criticality": "High",
+      "owner_role": "Inventory & Fulfillment Lead",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Retail Operations",
+      "process": "In-store sales",
+      "criticality": "Medium",
+      "owner_role": "General Manager",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Inventory",
+      "process": "Inventory synchronization and replenishment",
+      "criticality": "High",
+      "owner_role": "Inventory & Fulfillment Lead",
+      "target_rto_hours": 12
+    },
+    {
+      "category": "Customer Operations",
+      "process": "Customer service and order updates",
+      "criticality": "Medium",
+      "owner_role": "Customer Communications Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Finance",
+      "process": "Daily reconciliation and refunds",
+      "criticality": "Medium",
+      "owner_role": "General Manager",
+      "target_rto_hours": 24
+    }
+  ],
+  "step4_critical_applications_data": [
+    {
+      "application": "E-commerce platform",
+      "data_location": "Vendor cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 2,
+        "rpo_hours": 1
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Platform vendor",
+        "Payment gateway"
+      ]
+    },
+    {
+      "application": "Inventory management system",
+      "data_location": "Cloud SaaS",
+      "backup": {
+        "method": "Daily export",
+        "frequency": "Daily"
+      },
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Barcode scanners",
+        "Vendor availability"
+      ]
+    },
+    {
+      "application": "POS system",
+      "data_location": "Vendor cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Continuous sync"
+      },
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 1
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Payment processor"
+      ]
+    },
+    {
+      "application": "Shipping label platform",
+      "data_location": "Vendor cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 2
+      },
+      "dependencies": [
+        "Carrier API",
+        "Internet connectivity"
+      ]
+    },
+    {
+      "application": "Email/customer support",
+      "data_location": "Cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity"
+      ]
+    }
+  ],
+  "step5_critical_equipment": [
+    {
+      "equipment": "Warehouse packing stations",
+      "location": "Fulfillment area",
+      "redundancy": "Manual packing tables available",
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Barcode scanners",
+      "location": "Warehouse",
+      "redundancy": "2 spare scanners",
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 4
+      }
+    },
+    {
+      "equipment": "POS terminals",
+      "location": "Retail floor",
+      "redundancy": "Mobile POS device",
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 1
+      }
+    },
+    {
+      "equipment": "Network router/firewall",
+      "location": "Office closet",
+      "redundancy": "LTE backup router planned",
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 24
+      }
+    },
+    {
+      "equipment": "Security/camera system",
+      "location": "Store and warehouse",
+      "redundancy": "Cloud recording; local outage gap to be defined",
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": 24
+      }
+    },
+    {
+      "equipment": "Store HVAC",
+      "location": "Retail site",
+      "redundancy": "Repair vendor on-call",
+      "targets": {
+        "rto_hours": 48,
+        "rpo_hours": null
+      }
+    }
+  ],
+  "step6_key_suppliers": [
+    {
+      "supplier": "E-commerce platform vendor",
+      "contact_name": "Support",
+      "email": "support@shopcloud-demo.com",
+      "mobile": "+1-800-555-0901",
+      "service_or_product": "Online storefront",
+      "disruption_impact": "Online revenue interruption",
+      "backup_supplier": "Static maintenance page + marketplace fallback to be defined",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Payment gateway",
+      "contact_name": "Merchant Support",
+      "email": "help@paygate-demo.com",
+      "mobile": "+1-800-555-0902",
+      "service_or_product": "Online and POS payments",
+      "disruption_impact": "Payment acceptance disruption",
+      "backup_supplier": "Alternate payment method to be confirmed",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Parcel carrier",
+      "contact_name": "Account Desk",
+      "email": "service@carrier-demo.com",
+      "mobile": "+1-800-555-0903",
+      "service_or_product": "Parcel shipping",
+      "disruption_impact": "Order shipment delays",
+      "backup_supplier": "Secondary carrier",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Internet provider",
+      "contact_name": "Support",
+      "email": "support@isp-demo.com",
+      "mobile": "+1-800-555-0904",
+      "service_or_product": "Connectivity",
+      "disruption_impact": "POS, inventory, and fulfillment affected",
+      "backup_supplier": "LTE backup router planned",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Top merchandise supplier",
+      "contact_name": "Account Team",
+      "email": "orders@gear-demo.com",
+      "mobile": "+1-800-555-0905",
+      "service_or_product": "Outdoor gear inventory",
+      "disruption_impact": "Stockouts and lost sales",
+      "backup_supplier": "Alternate distributor",
+      "criticality": "Medium"
+    }
+  ],
+  "pre_identified_threat_scenarios": [
+    {
+      "threat": "E-commerce platform outage",
+      "pillar": "Cyber",
+      "likelihood": 3,
+      "impact": 5,
+      "existing_controls": "Vendor SLA; maintenance page; marketplace fallback to be defined",
+      "carrier_relevance": "Cyber and BI"
+    },
+    {
+      "threat": "Payment gateway outage",
+      "pillar": "Cyber",
+      "likelihood": 3,
+      "impact": 4,
+      "existing_controls": "Alternate payment method to be confirmed",
+      "carrier_relevance": "Revenue continuity"
+    },
+    {
+      "threat": "Warehouse/fire/water damage",
+      "pillar": "Facility",
+      "likelihood": 2,
+      "impact": 5,
+      "existing_controls": "Building controls; alternate site not documented",
+      "carrier_relevance": "Property and BI"
+    },
+    {
+      "threat": "Parcel carrier disruption",
+      "pillar": "Business",
+      "likelihood": 3,
+      "impact": 4,
+      "existing_controls": "Secondary carrier",
+      "carrier_relevance": "BI and customer satisfaction"
+    },
+    {
+      "threat": "Employee injury in fulfillment area",
+      "pillar": "Employee",
+      "likelihood": 3,
+      "impact": 3,
+      "existing_controls": "Safety training to be documented",
+      "carrier_relevance": "Workers compensation"
+    }
+  ],
+  "gaps_to_be_defined": [
+    {
+      "field": "Alternate fulfillment site/process",
+      "reason": "Reduces BI severity if primary site is unavailable.",
+      "priority": "High"
+    },
+    {
+      "field": "MFA/EDR evidence",
+      "reason": "Needed for cyber underwriting confidence.",
+      "priority": "High"
+    },
+    {
+      "field": "Peak-season continuity exercise",
+      "reason": "Proves operational discipline during highest revenue exposure.",
+      "priority": "Medium"
+    },
+    {
+      "field": "Fire/sprinkler certificate",
+      "reason": "Important for property underwriting.",
+      "priority": "Medium"
+    }
+  ],
+  "critical_processes_normalized": [
+    {
+      "category": "E-commerce",
+      "process": "Online storefront operations",
+      "criticality": "High",
+      "owner_role": "E-commerce Lead",
+      "target_rto_hours": 2
+    },
+    {
+      "category": "Payments",
+      "process": "Payment processing",
+      "criticality": "High",
+      "owner_role": "E-commerce Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Fulfillment",
+      "process": "Order picking, packing, and shipping",
+      "criticality": "High",
+      "owner_role": "Inventory & Fulfillment Lead",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Retail Operations",
+      "process": "In-store sales",
+      "criticality": "Medium",
+      "owner_role": "General Manager",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Inventory",
+      "process": "Inventory synchronization and replenishment",
+      "criticality": "High",
+      "owner_role": "Inventory & Fulfillment Lead",
+      "target_rto_hours": 12
+    },
+    {
+      "category": "Customer Operations",
+      "process": "Customer service and order updates",
+      "criticality": "Medium",
+      "owner_role": "Customer Communications Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Finance",
+      "process": "Daily reconciliation and refunds",
+      "criticality": "Medium",
+      "owner_role": "General Manager",
+      "target_rto_hours": 24
+    }
+  ],
+  "supplier_dependency_profile": {
+    "supplier_concentration_risk": "Derived from critical supplier list and backup supplier availability.",
+    "critical_suppliers_count": 4,
+    "backup_supplier_coverage": "Partial",
+    "carrier_relevance": "Supplier resilience helps reduce business interruption severity and restoration duration."
+  }
+}

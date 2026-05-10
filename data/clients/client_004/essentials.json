@@ -1,0 +1,547 @@
+{
+  "synthetic_demo_note": "Simulated demo client client_004 for InsuraCast BCP/insurance testing. Not a real company.",
+  "schema_version": "carrier_ready_essentials_v1",
+  "client_id": "client_004",
+  "generated_for_testing_date": "2026-05-09",
+  "client_profile": {
+    "company_name": "NorthBridge Accounting Advisors LLP (Demo)",
+    "display_name": "NorthBridge Accounting Advisors LLP (Demo)",
+    "street_address": "To be defined for real client",
+    "city": "Denver",
+    "state": "CO",
+    "zip_code": "80202",
+    "country": "United States",
+    "industry": "Professional Services / Accounting",
+    "employees_total": 54,
+    "operating_hours": "Mon\u2013Fri 8am\u20136pm, extended hours during tax season",
+    "services": [
+      "Tax preparation",
+      "Bookkeeping",
+      "Payroll advisory",
+      "Client financial reporting"
+    ],
+    "business_description": "Professional services firm with high dependency on client data confidentiality, cloud accounting platforms, secure document exchange, staff availability, and deadline-driven tax/compliance workflows.",
+    "continuity_notes": [
+      "Client data confidentiality and availability are key risk factors",
+      "Tax season deadlines create peak-period operational risk",
+      "Remote work capability improves facility resilience"
+    ],
+    "locations": [
+      {
+        "type": "Office",
+        "description": "Main office with remote-work capability",
+        "multi_site_redundancy": "Remote work supported"
+      }
+    ],
+    "customer_dependency_notes": "Clients depend on timely tax filings, payroll advice, and financial reporting; missed deadlines can cause penalties and reputational impact.",
+    "regulatory_or_contractual_notes": [
+      "Client confidentiality obligations",
+      "Tax filing deadlines",
+      "Data privacy expectations",
+      "Professional liability exposure"
+    ]
+  },
+  "step1_company": {
+    "company_name": "NorthBridge Accounting Advisors LLP (Demo)",
+    "street_address": "To be defined for real client",
+    "city": "Denver",
+    "state": "CO",
+    "zip_code": "80202",
+    "industry": "Professional Services / Accounting",
+    "employees_total": 54,
+    "operating_hours": "Mon\u2013Fri 8am\u20136pm, extended hours during tax season",
+    "services": [
+      "Tax preparation",
+      "Bookkeeping",
+      "Payroll advisory",
+      "Client financial reporting"
+    ],
+    "continuity_notes": [
+      "Client data confidentiality and availability are key risk factors",
+      "Tax season deadlines create peak-period operational risk",
+      "Remote work capability improves facility resilience"
+    ]
+  },
+  "report_generation_preferences": {
+    "report_name": "InsuraCast Evidence Package",
+    "primary_audience": "Insurance carrier / underwriter",
+    "primary_objective": "Support underwriting discussions and premium discount request using evidence-based continuity readiness.",
+    "must_include": [
+      "Business profile",
+      "Four-pillar score summary",
+      "Disruption likelihood",
+      "Loss size and duration",
+      "Operational discipline",
+      "Standards alignment",
+      "Risk registry",
+      "Gaps and recommendations",
+      "Premium discount support narrative"
+    ],
+    "do_not_claim": [
+      "Guaranteed premium discount",
+      "ISO certification",
+      "Official third-party certification"
+    ]
+  },
+  "insurance_submission_context": {
+    "target_insurance_lines": [
+      "Cyber",
+      "Professional Liability",
+      "Business Interruption",
+      "Workers Compensation"
+    ],
+    "discount_request_positioning": "Use remote work readiness, MFA, secure document workflows, and deadline continuity procedures to support underwriting discussions.",
+    "carrier_questions_to_answer": [
+      "How is client data protected?",
+      "How are filing deadlines managed during disruption?",
+      "Can staff continue working remotely?",
+      "What cyber controls exist?"
+    ]
+  },
+  "business_impact_financials": {
+    "annual_revenue_usd": 6400000,
+    "operating_days_per_year": 250,
+    "gross_margin_percent": 48,
+    "revenue_per_operating_day_usd": 25600,
+    "gross_profit_per_operating_day_usd": 12288,
+    "business_interruption_limit_usd": "to_be_defined",
+    "extra_expense_limit_usd": "to_be_defined"
+  },
+  "facility_profile": {
+    "site_count": 1,
+    "single_site_dependency": false,
+    "owned_or_leased": "Leased",
+    "backup_power": "Not required for remote operation; office UPS for network",
+    "fire_detection": "Building-managed; evidence to be attached",
+    "fire_suppression": "Building-managed; evidence to be attached",
+    "alternate_site": "Remote work operating model",
+    "property_carrier_relevance": "Facility dependency is lower than cyber/data dependency because remote work can sustain client service."
+  },
+  "employee_safety_and_workforce_profile": {
+    "employee_count": 54,
+    "shift_dependency": "Deadline-driven professional staff availability",
+    "cross_training": "Partial by service line",
+    "safety_training_frequency": "Annual office safety awareness to be confirmed",
+    "evacuation_plan": "Building evacuation procedures to be attached",
+    "workers_comp_relevance": "Lower physical hazard profile; ergonomic and remote-work safety practices remain relevant."
+  },
+  "cyber_and_technology_profile": {
+    "mfa_status": "Enabled for major cloud systems",
+    "edr_status": "Managed endpoint security claimed; evidence to be attached",
+    "backup_restore_test_date": "to_be_defined",
+    "critical_systems": [
+      "Cloud tax software",
+      "Document portal",
+      "Microsoft 365",
+      "Practice management"
+    ],
+    "cyber_carrier_relevance": "Client data confidentiality, MFA, endpoint controls, and vendor recovery are central to cyber underwriting."
+  },
+  "business_continuity_program_evidence": {
+    "bc_policy_exists": "partial",
+    "bcp_document_exists": "partial",
+    "last_exercise_date": "to_be_defined",
+    "exercise_type": "Tax-season disruption tabletop recommended",
+    "corrective_action_tracking": "to_be_defined",
+    "leadership_attestation_available": "to_be_defined",
+    "documented_roles_available": true,
+    "carrier_relevance": "Carriers will value documented deadline continuity, client communication, and secure remote work procedures."
+  },
+  "step2_team_members": [
+    {
+      "name": "Monica Hayes",
+      "role": "Incident Commander / Managing Partner",
+      "email": "mhayes@northbridge-demo.com",
+      "mobile": "+1-303-555-0601",
+      "alternate": {
+        "name": "Ethan Rivera",
+        "mobile": "+1-303-555-0602"
+      }
+    },
+    {
+      "name": "Ethan Rivera",
+      "role": "Operations Manager",
+      "email": "erivera@northbridge-demo.com",
+      "mobile": "+1-303-555-0602",
+      "alternate": {
+        "name": "Sara Ahmed",
+        "mobile": "+1-303-555-0603"
+      }
+    },
+    {
+      "name": "Sara Ahmed",
+      "role": "IT & Security Lead",
+      "email": "sahmed@northbridge-demo.com",
+      "mobile": "+1-303-555-0603",
+      "alternate": {
+        "name": "Monica Hayes",
+        "mobile": "+1-303-555-0601"
+      }
+    },
+    {
+      "name": "Priyanka Rao",
+      "role": "Client Communications Lead",
+      "email": "prao@northbridge-demo.com",
+      "mobile": "+1-303-555-0604",
+      "alternate": {
+        "name": "Ethan Rivera",
+        "mobile": "+1-303-555-0602"
+      }
+    },
+    {
+      "name": "Luke Bennett",
+      "role": "HR / Employee Safety Lead",
+      "email": "lbennett@northbridge-demo.com",
+      "mobile": "+1-303-555-0605",
+      "alternate": {
+        "name": "Sara Ahmed",
+        "mobile": "+1-303-555-0603"
+      }
+    }
+  ],
+  "step3_critical_processes": [
+    {
+      "category": "Client Service",
+      "process": "Tax filing and deadline management",
+      "criticality": "High",
+      "owner_role": "Managing Partner",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Client Service",
+      "process": "Client document intake and review",
+      "criticality": "High",
+      "owner_role": "Operations Manager",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "IT",
+      "process": "Cloud accounting platform access",
+      "criticality": "High",
+      "owner_role": "IT & Security Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Data Security",
+      "process": "Secure document portal and data protection",
+      "criticality": "High",
+      "owner_role": "IT & Security Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Communications",
+      "process": "Client communications during disruption",
+      "criticality": "High",
+      "owner_role": "Client Communications Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "People",
+      "process": "Remote work continuity",
+      "criticality": "High",
+      "owner_role": "HR / Employee Safety Lead",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Finance",
+      "process": "Billing and accounts receivable",
+      "criticality": "Medium",
+      "owner_role": "Operations Manager",
+      "target_rto_hours": 48
+    }
+  ],
+  "step4_critical_applications_data": [
+    {
+      "application": "Cloud tax software",
+      "data_location": "Vendor cloud",
+      "backup": {
+        "method": "Vendor-managed backups",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "MFA",
+        "Vendor availability"
+      ]
+    },
+    {
+      "application": "Secure client document portal",
+      "data_location": "Vendor cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 2
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "MFA",
+        "Vendor availability"
+      ]
+    },
+    {
+      "application": "Microsoft 365 / Teams",
+      "data_location": "Cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Identity provider"
+      ]
+    },
+    {
+      "application": "Practice management platform",
+      "data_location": "Vendor cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Daily"
+      },
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Vendor availability"
+      ]
+    },
+    {
+      "application": "Password manager",
+      "data_location": "Cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Identity provider",
+        "MFA"
+      ]
+    }
+  ],
+  "step5_critical_equipment": [
+    {
+      "equipment": "Employee laptops",
+      "location": "Office and remote",
+      "redundancy": "Loaner laptops available",
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": 24
+      }
+    },
+    {
+      "equipment": "Network router/firewall",
+      "location": "Office IT closet",
+      "redundancy": "Remote work can bypass office network",
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 24
+      }
+    },
+    {
+      "equipment": "Document scanners",
+      "location": "Office",
+      "redundancy": "Mobile scanning workaround",
+      "targets": {
+        "rto_hours": 48,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Conference room equipment",
+      "location": "Office",
+      "redundancy": "Teams/Zoom remote meeting fallback",
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Office access system",
+      "location": "Main office",
+      "redundancy": "Remote work fallback",
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": null
+      }
+    }
+  ],
+  "step6_key_suppliers": [
+    {
+      "supplier": "Cloud tax software vendor",
+      "contact_name": "Support",
+      "email": "support@taxcloud-demo.com",
+      "mobile": "+1-800-555-0701",
+      "service_or_product": "Tax preparation platform",
+      "disruption_impact": "Tax filing work delayed",
+      "backup_supplier": "Manual extension filing workflow",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Secure document portal vendor",
+      "contact_name": "Support",
+      "email": "help@docportal-demo.com",
+      "mobile": "+1-800-555-0702",
+      "service_or_product": "Client document exchange",
+      "disruption_impact": "Client intake and review disrupted",
+      "backup_supplier": "Encrypted email fallback",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Internet provider",
+      "contact_name": "Support",
+      "email": "support@isp-demo.com",
+      "mobile": "+1-800-555-0703",
+      "service_or_product": "Office connectivity",
+      "disruption_impact": "Office productivity affected; remote work fallback available",
+      "backup_supplier": "Remote work/home internet",
+      "criticality": "Medium"
+    },
+    {
+      "supplier": "Payroll platform",
+      "contact_name": "Account Team",
+      "email": "support@payroll-demo.com",
+      "mobile": "+1-800-555-0704",
+      "service_or_product": "Client payroll advisory data",
+      "disruption_impact": "Payroll service deadlines affected",
+      "backup_supplier": "Manual support workflow",
+      "criticality": "Medium"
+    }
+  ],
+  "pre_identified_threat_scenarios": [
+    {
+      "threat": "Ransomware / client data access outage",
+      "pillar": "Cyber",
+      "likelihood": 3,
+      "impact": 5,
+      "existing_controls": "MFA; endpoint security evidence pending",
+      "carrier_relevance": "Cyber and professional liability"
+    },
+    {
+      "threat": "Cloud tax software outage during deadline period",
+      "pillar": "Business",
+      "likelihood": 3,
+      "impact": 5,
+      "existing_controls": "Vendor SLA; extension workflow",
+      "carrier_relevance": "BI and professional liability"
+    },
+    {
+      "threat": "Office inaccessible due to weather/fire",
+      "pillar": "Facility",
+      "likelihood": 2,
+      "impact": 3,
+      "existing_controls": "Remote work capability",
+      "carrier_relevance": "Property and BI"
+    },
+    {
+      "threat": "Key staff unavailability during tax season",
+      "pillar": "Employee",
+      "likelihood": 3,
+      "impact": 4,
+      "existing_controls": "Partial cross-training",
+      "carrier_relevance": "Operational resilience"
+    },
+    {
+      "threat": "Document portal outage",
+      "pillar": "Cyber",
+      "likelihood": 3,
+      "impact": 4,
+      "existing_controls": "Encrypted email fallback",
+      "carrier_relevance": "Cyber and client service continuity"
+    }
+  ],
+  "gaps_to_be_defined": [
+    {
+      "field": "Endpoint security evidence",
+      "reason": "Needed for cyber underwriting confidence.",
+      "priority": "High"
+    },
+    {
+      "field": "Last remote-work continuity test",
+      "reason": "Demonstrates operational discipline.",
+      "priority": "Medium"
+    },
+    {
+      "field": "Client communication templates",
+      "reason": "Supports crisis communication evidence.",
+      "priority": "Medium"
+    },
+    {
+      "field": "Backup restore / vendor recovery evidence",
+      "reason": "Needed to confirm RTO/RPO confidence.",
+      "priority": "High"
+    }
+  ],
+  "critical_processes_normalized": [
+    {
+      "category": "Client Service",
+      "process": "Tax filing and deadline management",
+      "criticality": "High",
+      "owner_role": "Managing Partner",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Client Service",
+      "process": "Client document intake and review",
+      "criticality": "High",
+      "owner_role": "Operations Manager",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "IT",
+      "process": "Cloud accounting platform access",
+      "criticality": "High",
+      "owner_role": "IT & Security Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Data Security",
+      "process": "Secure document portal and data protection",
+      "criticality": "High",
+      "owner_role": "IT & Security Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Communications",
+      "process": "Client communications during disruption",
+      "criticality": "High",
+      "owner_role": "Client Communications Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "People",
+      "process": "Remote work continuity",
+      "criticality": "High",
+      "owner_role": "HR / Employee Safety Lead",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Finance",
+      "process": "Billing and accounts receivable",
+      "criticality": "Medium",
+      "owner_role": "Operations Manager",
+      "target_rto_hours": 48
+    }
+  ],
+  "supplier_dependency_profile": {
+    "supplier_concentration_risk": "Derived from critical supplier list and backup supplier availability.",
+    "critical_suppliers_count": 2,
+    "backup_supplier_coverage": "Documented for listed suppliers",
+    "carrier_relevance": "Supplier resilience helps reduce business interruption severity and restoration duration."
+  }
+}

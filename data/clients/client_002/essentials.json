@@ -1,0 +1,549 @@
+{
+  "synthetic_demo_note": "Simulated demo client client_002 for InsuraCast BCP/insurance testing. Not a real company.",
+  "schema_version": "carrier_ready_essentials_v1",
+  "client_id": "client_002",
+  "generated_for_testing_date": "2026-05-09",
+  "client_profile": {
+    "company_name": "Harborview Kitchen & Catering LLC (Demo)",
+    "display_name": "Harborview Kitchen & Catering LLC (Demo)",
+    "street_address": "To be defined for real client",
+    "city": "Tampa",
+    "state": "FL",
+    "zip_code": "33602",
+    "country": "United States",
+    "industry": "Food Service / Restaurant & Catering",
+    "employees_total": 28,
+    "operating_hours": "Mon\u2013Sat 7am\u201310pm, Sun 8am\u20133pm",
+    "services": [
+      "Restaurant dining",
+      "Corporate catering",
+      "Online ordering",
+      "Local delivery"
+    ],
+    "business_description": "Single-location restaurant and catering business with high dependency on refrigeration, kitchen utilities, point-of-sale systems, supplier deliveries, and food safety controls.",
+    "continuity_notes": [
+      "Food safety and refrigeration continuity are top priorities",
+      "Revenue is highly sensitive to short disruptions during lunch/dinner windows",
+      "Severe weather and utility outage exposure is material"
+    ],
+    "locations": [
+      {
+        "type": "Primary site",
+        "description": "Single restaurant and catering kitchen",
+        "multi_site_redundancy": "No"
+      }
+    ],
+    "customer_dependency_notes": "Corporate catering clients require timely fulfillment; online ordering and POS outages directly affect sales.",
+    "regulatory_or_contractual_notes": [
+      "Local health department requirements",
+      "Food safety and temperature control obligations",
+      "Catering contract service expectations"
+    ]
+  },
+  "step1_company": {
+    "company_name": "Harborview Kitchen & Catering LLC (Demo)",
+    "street_address": "To be defined for real client",
+    "city": "Tampa",
+    "state": "FL",
+    "zip_code": "33602",
+    "industry": "Food Service / Restaurant & Catering",
+    "employees_total": 28,
+    "operating_hours": "Mon\u2013Sat 7am\u201310pm, Sun 8am\u20133pm",
+    "services": [
+      "Restaurant dining",
+      "Corporate catering",
+      "Online ordering",
+      "Local delivery"
+    ],
+    "continuity_notes": [
+      "Food safety and refrigeration continuity are top priorities",
+      "Revenue is highly sensitive to short disruptions during lunch/dinner windows",
+      "Severe weather and utility outage exposure is material"
+    ]
+  },
+  "report_generation_preferences": {
+    "report_name": "InsuraCast Evidence Package",
+    "primary_audience": "Insurance carrier / underwriter",
+    "primary_objective": "Support underwriting discussions and premium discount request using evidence-based continuity readiness.",
+    "must_include": [
+      "Business profile",
+      "Four-pillar score summary",
+      "Disruption likelihood",
+      "Loss size and duration",
+      "Operational discipline",
+      "Standards alignment",
+      "Risk registry",
+      "Gaps and recommendations",
+      "Premium discount support narrative"
+    ],
+    "do_not_claim": [
+      "Guaranteed premium discount",
+      "ISO certification",
+      "Official third-party certification"
+    ]
+  },
+  "insurance_submission_context": {
+    "target_insurance_lines": [
+      "Property",
+      "Business Interruption",
+      "Equipment Breakdown",
+      "Workers Compensation",
+      "General Liability"
+    ],
+    "discount_request_positioning": "Use documented refrigeration controls, supplier backup options, employee safety practices, and incident communication readiness to support premium discount discussions.",
+    "carrier_questions_to_answer": [
+      "How quickly can food operations resume?",
+      "What limits spoilage exposure?",
+      "How are employees and customers protected?",
+      "What controls reduce a small outage becoming a large claim?"
+    ]
+  },
+  "business_impact_financials": {
+    "annual_revenue_usd": 1800000,
+    "operating_days_per_year": 310,
+    "gross_margin_percent": 42,
+    "revenue_per_operating_day_usd": 5806,
+    "gross_profit_per_operating_day_usd": 2439,
+    "business_interruption_limit_usd": "to_be_defined",
+    "extra_expense_limit_usd": "to_be_defined"
+  },
+  "facility_profile": {
+    "site_count": 1,
+    "single_site_dependency": true,
+    "owned_or_leased": "Leased",
+    "backup_power": "Small portable generator; not full kitchen load",
+    "fire_detection": "To be confirmed",
+    "fire_suppression": "Commercial kitchen hood suppression expected; evidence to be attached",
+    "alternate_site": "No full alternate kitchen; catering may be partially shifted to partner kitchen if available",
+    "property_carrier_relevance": "Cold storage, kitchen utilities, and single-site dependency are key property and business interruption concerns."
+  },
+  "employee_safety_and_workforce_profile": {
+    "employee_count": 28,
+    "shift_dependency": "High for kitchen and service staff",
+    "cross_training": "Partial",
+    "safety_training_frequency": "to_be_defined",
+    "evacuation_plan": "Basic site evacuation process to be documented",
+    "workers_comp_relevance": "Kitchen safety, slip/trip/fall controls, and emergency procedures influence workers compensation risk posture."
+  },
+  "cyber_and_technology_profile": {
+    "mfa_status": "Partial / vendor dependent",
+    "edr_status": "to_be_defined",
+    "backup_restore_test_date": "to_be_defined",
+    "critical_systems": [
+      "POS",
+      "Online ordering",
+      "Email"
+    ],
+    "cyber_carrier_relevance": "POS, payment, and online ordering dependency create revenue and customer-service exposure during cyber or vendor outages."
+  },
+  "business_continuity_program_evidence": {
+    "bc_policy_exists": "partial",
+    "bcp_document_exists": "partial",
+    "last_exercise_date": "to_be_defined",
+    "exercise_type": "to_be_defined",
+    "corrective_action_tracking": "to_be_defined",
+    "leadership_attestation_available": "to_be_defined",
+    "documented_roles_available": true,
+    "carrier_relevance": "Operational discipline evidence helps carriers see whether plans are maintained and executable."
+  },
+  "step2_team_members": [
+    {
+      "name": "Elena Cruz",
+      "role": "Incident Commander / Owner",
+      "email": "ecruz@harborview-demo.com",
+      "mobile": "+1-813-555-0201",
+      "alternate": {
+        "name": "Marcus Bell",
+        "mobile": "+1-813-555-0202"
+      }
+    },
+    {
+      "name": "Marcus Bell",
+      "role": "Operations Manager",
+      "email": "mbell@harborview-demo.com",
+      "mobile": "+1-813-555-0202",
+      "alternate": {
+        "name": "Nina Patel",
+        "mobile": "+1-813-555-0203"
+      }
+    },
+    {
+      "name": "Nina Patel",
+      "role": "Food Safety Lead",
+      "email": "npatel@harborview-demo.com",
+      "mobile": "+1-813-555-0203",
+      "alternate": {
+        "name": "Owen Brooks",
+        "mobile": "+1-813-555-0204"
+      }
+    },
+    {
+      "name": "Owen Brooks",
+      "role": "Facilities & Equipment Lead",
+      "email": "obrooks@harborview-demo.com",
+      "mobile": "+1-813-555-0204",
+      "alternate": {
+        "name": "Elena Cruz",
+        "mobile": "+1-813-555-0201"
+      }
+    },
+    {
+      "name": "Grace Lin",
+      "role": "Customer Communications Lead",
+      "email": "glin@harborview-demo.com",
+      "mobile": "+1-813-555-0205",
+      "alternate": {
+        "name": "Marcus Bell",
+        "mobile": "+1-813-555-0202"
+      }
+    }
+  ],
+  "step3_critical_processes": [
+    {
+      "category": "Food Operations",
+      "process": "Food preparation and kitchen production",
+      "criticality": "High",
+      "owner_role": "Operations Manager",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Food Safety",
+      "process": "Cold storage temperature monitoring",
+      "criticality": "High",
+      "owner_role": "Food Safety Lead",
+      "target_rto_hours": 1
+    },
+    {
+      "category": "Customer Operations",
+      "process": "POS and payment processing",
+      "criticality": "High",
+      "owner_role": "Operations Manager",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Supply Chain",
+      "process": "Fresh food receiving",
+      "criticality": "High",
+      "owner_role": "Operations Manager",
+      "target_rto_hours": 12
+    },
+    {
+      "category": "Catering",
+      "process": "Corporate catering order fulfillment",
+      "criticality": "High",
+      "owner_role": "Owner",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Communications",
+      "process": "Customer notification and order updates",
+      "criticality": "Medium",
+      "owner_role": "Customer Communications Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Finance",
+      "process": "Daily sales close and reconciliation",
+      "criticality": "Medium",
+      "owner_role": "Owner",
+      "target_rto_hours": 24
+    }
+  ],
+  "step4_critical_applications_data": [
+    {
+      "application": "POS and payments platform",
+      "data_location": "Vendor cloud",
+      "backup": {
+        "method": "Vendor-managed transaction history",
+        "frequency": "Continuous vendor sync"
+      },
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 1
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Payment processor",
+        "Vendor availability"
+      ]
+    },
+    {
+      "application": "Online ordering platform",
+      "data_location": "Vendor cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Menu data",
+        "Vendor availability"
+      ]
+    },
+    {
+      "application": "Inventory spreadsheet / cloud drive",
+      "data_location": "Cloud drive",
+      "backup": {
+        "method": "Cloud version history",
+        "frequency": "Daily"
+      },
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": 24
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Manager access"
+      ]
+    },
+    {
+      "application": "Email and customer messaging",
+      "data_location": "Cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Mobile access"
+      ]
+    }
+  ],
+  "step5_critical_equipment": [
+    {
+      "equipment": "Walk-in refrigerator",
+      "location": "Kitchen",
+      "redundancy": "Temperature alarms; backup refrigerated storage vendor identified",
+      "targets": {
+        "rto_hours": 1,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Walk-in freezer",
+      "location": "Kitchen",
+      "redundancy": "Temperature alarms; emergency dry ice vendor",
+      "targets": {
+        "rto_hours": 1,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Cooking line and ovens",
+      "location": "Kitchen",
+      "redundancy": "Limited redundancy; repair vendor on-call",
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "POS terminals",
+      "location": "Front counter",
+      "redundancy": "Manual card imprint / offline payment process",
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 1
+      }
+    },
+    {
+      "equipment": "Network router and Wi-Fi",
+      "location": "Office closet",
+      "redundancy": "LTE hotspot available",
+      "targets": {
+        "rto_hours": 4,
+        "rpo_hours": 24
+      }
+    },
+    {
+      "equipment": "Portable generator",
+      "location": "Storage",
+      "redundancy": "Small unit only; not full kitchen capacity",
+      "targets": {
+        "rto_hours": 2,
+        "rpo_hours": null
+      }
+    }
+  ],
+  "step6_key_suppliers": [
+    {
+      "supplier": "Fresh food distributor",
+      "contact_name": "Dispatch",
+      "email": "orders@fresh-demo.com",
+      "mobile": "+1-800-555-0301",
+      "service_or_product": "Produce, dairy, meat",
+      "disruption_impact": "Menu availability and catering commitments affected",
+      "backup_supplier": "Local restaurant supply cash-and-carry",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Refrigeration repair vendor",
+      "contact_name": "Service Desk",
+      "email": "support@coldfix-demo.com",
+      "mobile": "+1-813-555-0302",
+      "service_or_product": "Cold storage repair",
+      "disruption_impact": "Spoilage and food safety exposure",
+      "backup_supplier": "Secondary HVAC/refrigeration vendor",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Internet provider",
+      "contact_name": "Support",
+      "email": "support@isp-demo.com",
+      "mobile": "+1-800-555-0303",
+      "service_or_product": "Connectivity",
+      "disruption_impact": "POS and online ordering disruption",
+      "backup_supplier": "LTE hotspot",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Payment processor",
+      "contact_name": "Merchant Support",
+      "email": "help@pay-demo.com",
+      "mobile": "+1-800-555-0304",
+      "service_or_product": "Card payments",
+      "disruption_impact": "Revenue collection friction",
+      "backup_supplier": "Cash/manual fallback",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Waste disposal",
+      "contact_name": "Account Team",
+      "email": "service@waste-demo.com",
+      "mobile": "+1-813-555-0305",
+      "service_or_product": "Waste pickup",
+      "disruption_impact": "Sanitation and compliance issue if delayed",
+      "backup_supplier": "To be defined",
+      "criticality": "Medium"
+    }
+  ],
+  "pre_identified_threat_scenarios": [
+    {
+      "threat": "Utility power outage / severe storm",
+      "pillar": "Facility",
+      "likelihood": 4,
+      "impact": 5,
+      "existing_controls": "Small generator, temperature alarms, manual procedures",
+      "carrier_relevance": "Property and business interruption"
+    },
+    {
+      "threat": "Walk-in refrigeration failure",
+      "pillar": "Facility",
+      "likelihood": 3,
+      "impact": 5,
+      "existing_controls": "Temperature monitoring and repair vendor",
+      "carrier_relevance": "Spoilage and equipment breakdown"
+    },
+    {
+      "threat": "POS / payment processor outage",
+      "pillar": "Cyber",
+      "likelihood": 3,
+      "impact": 4,
+      "existing_controls": "Manual payment fallback",
+      "carrier_relevance": "Revenue continuity"
+    },
+    {
+      "threat": "Fresh food supplier disruption",
+      "pillar": "Business",
+      "likelihood": 3,
+      "impact": 4,
+      "existing_controls": "Backup local supplier",
+      "carrier_relevance": "Business interruption severity"
+    },
+    {
+      "threat": "Employee injury / kitchen accident",
+      "pillar": "Employee",
+      "likelihood": 3,
+      "impact": 4,
+      "existing_controls": "Safety procedures to be confirmed",
+      "carrier_relevance": "Workers compensation"
+    }
+  ],
+  "gaps_to_be_defined": [
+    {
+      "field": "Business interruption coverage limit",
+      "reason": "Needed to align estimated loss and insurance recovery assumptions.",
+      "priority": "High"
+    },
+    {
+      "field": "Last tabletop exercise date",
+      "reason": "Carrier may ask for evidence that plans are tested.",
+      "priority": "High"
+    },
+    {
+      "field": "Fire suppression certificate",
+      "reason": "Important for property underwriting.",
+      "priority": "High"
+    },
+    {
+      "field": "Backup power capacity",
+      "reason": "Need to confirm whether refrigeration and POS can run during outage.",
+      "priority": "Medium"
+    }
+  ],
+  "critical_processes_normalized": [
+    {
+      "category": "Food Operations",
+      "process": "Food preparation and kitchen production",
+      "criticality": "High",
+      "owner_role": "Operations Manager",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Food Safety",
+      "process": "Cold storage temperature monitoring",
+      "criticality": "High",
+      "owner_role": "Food Safety Lead",
+      "target_rto_hours": 1
+    },
+    {
+      "category": "Customer Operations",
+      "process": "POS and payment processing",
+      "criticality": "High",
+      "owner_role": "Operations Manager",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Supply Chain",
+      "process": "Fresh food receiving",
+      "criticality": "High",
+      "owner_role": "Operations Manager",
+      "target_rto_hours": 12
+    },
+    {
+      "category": "Catering",
+      "process": "Corporate catering order fulfillment",
+      "criticality": "High",
+      "owner_role": "Owner",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Communications",
+      "process": "Customer notification and order updates",
+      "criticality": "Medium",
+      "owner_role": "Customer Communications Lead",
+      "target_rto_hours": 4
+    },
+    {
+      "category": "Finance",
+      "process": "Daily sales close and reconciliation",
+      "criticality": "Medium",
+      "owner_role": "Owner",
+      "target_rto_hours": 24
+    }
+  ],
+  "supplier_dependency_profile": {
+    "supplier_concentration_risk": "Derived from critical supplier list and backup supplier availability.",
+    "critical_suppliers_count": 4,
+    "backup_supplier_coverage": "Partial",
+    "carrier_relevance": "Supplier resilience helps reduce business interruption severity and restoration duration."
+  }
+}

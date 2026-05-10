@@ -1,0 +1,564 @@
+{
+  "synthetic_demo_note": "Simulated demo client client_003 for InsuraCast BCP/insurance testing. Not a real company.",
+  "schema_version": "carrier_ready_essentials_v1",
+  "client_id": "client_003",
+  "generated_for_testing_date": "2026-05-09",
+  "client_profile": {
+    "company_name": "Summit Precision Components Inc. (Demo)",
+    "display_name": "Summit Precision Components Inc. (Demo)",
+    "street_address": "To be defined for real client",
+    "city": "Columbus",
+    "state": "OH",
+    "zip_code": "43215",
+    "country": "United States",
+    "industry": "Manufacturing / Precision Components",
+    "employees_total": 86,
+    "operating_hours": "Mon\u2013Fri 6am\u20136pm, limited Saturday production",
+    "services": [
+      "CNC machining",
+      "Quality inspection",
+      "Component assembly",
+      "Customer shipping"
+    ],
+    "business_description": "Single-site precision manufacturing business with material dependency on CNC equipment, quality release, ERP/MRP systems, utility power, compressed air, and specialty suppliers.",
+    "continuity_notes": [
+      "Revenue is sensitive to production line downtime",
+      "Quality release is required before shipment",
+      "Power, compressed air, and machine repair lead times drive period of restoration"
+    ],
+    "locations": [
+      {
+        "type": "Manufacturing plant",
+        "description": "Single production and warehouse facility",
+        "multi_site_redundancy": "No"
+      }
+    ],
+    "customer_dependency_notes": "Industrial customers rely on on-time component delivery; delayed shipments may affect customer production schedules.",
+    "regulatory_or_contractual_notes": [
+      "Customer quality requirements",
+      "Contractual delivery obligations",
+      "Workplace safety obligations"
+    ]
+  },
+  "step1_company": {
+    "company_name": "Summit Precision Components Inc. (Demo)",
+    "street_address": "To be defined for real client",
+    "city": "Columbus",
+    "state": "OH",
+    "zip_code": "43215",
+    "industry": "Manufacturing / Precision Components",
+    "employees_total": 86,
+    "operating_hours": "Mon\u2013Fri 6am\u20136pm, limited Saturday production",
+    "services": [
+      "CNC machining",
+      "Quality inspection",
+      "Component assembly",
+      "Customer shipping"
+    ],
+    "continuity_notes": [
+      "Revenue is sensitive to production line downtime",
+      "Quality release is required before shipment",
+      "Power, compressed air, and machine repair lead times drive period of restoration"
+    ]
+  },
+  "report_generation_preferences": {
+    "report_name": "InsuraCast Evidence Package",
+    "primary_audience": "Insurance carrier / underwriter",
+    "primary_objective": "Support underwriting discussions and premium discount request using evidence-based continuity readiness.",
+    "must_include": [
+      "Business profile",
+      "Four-pillar score summary",
+      "Disruption likelihood",
+      "Loss size and duration",
+      "Operational discipline",
+      "Standards alignment",
+      "Risk registry",
+      "Gaps and recommendations",
+      "Premium discount support narrative"
+    ],
+    "do_not_claim": [
+      "Guaranteed premium discount",
+      "ISO certification",
+      "Official third-party certification"
+    ]
+  },
+  "insurance_submission_context": {
+    "target_insurance_lines": [
+      "Property",
+      "Business Interruption",
+      "Equipment Breakdown",
+      "Workers Compensation",
+      "Cyber"
+    ],
+    "discount_request_positioning": "Use documented recovery sequencing, machine/vendor dependencies, quality controls, and continuity readiness to support property, BI, equipment breakdown, and workers compensation discussions.",
+    "carrier_questions_to_answer": [
+      "What drives the period of restoration?",
+      "How quickly can production and quality release resume?",
+      "Which single points of failure remain?",
+      "What reduces BI and extra expense severity?"
+    ]
+  },
+  "business_impact_financials": {
+    "annual_revenue_usd": 12500000,
+    "operating_days_per_year": 250,
+    "gross_margin_percent": 34,
+    "revenue_per_operating_day_usd": 50000,
+    "gross_profit_per_operating_day_usd": 17000,
+    "business_interruption_limit_usd": "to_be_defined",
+    "extra_expense_limit_usd": "to_be_defined"
+  },
+  "facility_profile": {
+    "site_count": 1,
+    "single_site_dependency": true,
+    "owned_or_leased": "Leased",
+    "backup_power": "No production-grade generator documented",
+    "fire_detection": "To be confirmed",
+    "fire_suppression": "To be confirmed",
+    "alternate_site": "No alternate manufacturing site documented",
+    "property_carrier_relevance": "Single-site production, compressed air, and specialized machines are key restoration and property/BI drivers."
+  },
+  "employee_safety_and_workforce_profile": {
+    "employee_count": 86,
+    "shift_dependency": "Production workforce is required for recovery",
+    "cross_training": "Partial across production cells",
+    "safety_training_frequency": "Quarterly toolbox talks claimed; evidence to be attached",
+    "evacuation_plan": "Documented evacuation assembly point to be confirmed",
+    "workers_comp_relevance": "Machine safety, lockout/tagout, and trained response roles affect workers compensation risk."
+  },
+  "cyber_and_technology_profile": {
+    "mfa_status": "Enabled for ERP and Microsoft 365",
+    "edr_status": "to_be_defined",
+    "backup_restore_test_date": "to_be_defined",
+    "critical_systems": [
+      "ERP/MRP",
+      "CAD/CAM repository",
+      "Quality records",
+      "Shipping portal"
+    ],
+    "cyber_carrier_relevance": "ERP and CAD/CAM availability directly affect scheduling, production, and shipping."
+  },
+  "business_continuity_program_evidence": {
+    "bc_policy_exists": "partial",
+    "bcp_document_exists": "partial",
+    "last_exercise_date": "to_be_defined",
+    "exercise_type": "to_be_defined",
+    "corrective_action_tracking": "partial",
+    "leadership_attestation_available": "to_be_defined",
+    "documented_roles_available": true,
+    "carrier_relevance": "Carriers look for tested recovery sequencing, vendor repair dependencies, and corrective action tracking."
+  },
+  "step2_team_members": [
+    {
+      "name": "Rachel Morgan",
+      "role": "Incident Commander / Plant Manager",
+      "email": "rmorgan@summitprecision-demo.com",
+      "mobile": "+1-614-555-0401",
+      "alternate": {
+        "name": "Daniel Cho",
+        "mobile": "+1-614-555-0402"
+      }
+    },
+    {
+      "name": "Daniel Cho",
+      "role": "Production Lead",
+      "email": "dcho@summitprecision-demo.com",
+      "mobile": "+1-614-555-0402",
+      "alternate": {
+        "name": "Alisha Reed",
+        "mobile": "+1-614-555-0403"
+      }
+    },
+    {
+      "name": "Alisha Reed",
+      "role": "Quality Lead",
+      "email": "areed@summitprecision-demo.com",
+      "mobile": "+1-614-555-0403",
+      "alternate": {
+        "name": "Vikram Nair",
+        "mobile": "+1-614-555-0404"
+      }
+    },
+    {
+      "name": "Vikram Nair",
+      "role": "IT/ERP Lead",
+      "email": "vnair@summitprecision-demo.com",
+      "mobile": "+1-614-555-0404",
+      "alternate": {
+        "name": "Rachel Morgan",
+        "mobile": "+1-614-555-0401"
+      }
+    },
+    {
+      "name": "Kelly Brooks",
+      "role": "Facilities & Safety Lead",
+      "email": "kbrooks@summitprecision-demo.com",
+      "mobile": "+1-614-555-0405",
+      "alternate": {
+        "name": "Daniel Cho",
+        "mobile": "+1-614-555-0402"
+      }
+    }
+  ],
+  "step3_critical_processes": [
+    {
+      "category": "Production",
+      "process": "CNC production line operations",
+      "criticality": "High",
+      "owner_role": "Production Lead",
+      "target_rto_hours": 24
+    },
+    {
+      "category": "Quality",
+      "process": "Quality inspection and product release",
+      "criticality": "High",
+      "owner_role": "Quality Lead",
+      "target_rto_hours": 24
+    },
+    {
+      "category": "IT",
+      "process": "ERP/MRP scheduling and work orders",
+      "criticality": "High",
+      "owner_role": "IT/ERP Lead",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Logistics",
+      "process": "Shipping and customer fulfillment",
+      "criticality": "High",
+      "owner_role": "Production Lead",
+      "target_rto_hours": 48
+    },
+    {
+      "category": "Supply Chain",
+      "process": "Specialty metal/tooling procurement",
+      "criticality": "High",
+      "owner_role": "Production Lead",
+      "target_rto_hours": 72
+    },
+    {
+      "category": "Finance",
+      "process": "Invoicing and order billing",
+      "criticality": "Medium",
+      "owner_role": "Plant Manager",
+      "target_rto_hours": 72
+    },
+    {
+      "category": "Safety",
+      "process": "Employee safety and incident response",
+      "criticality": "High",
+      "owner_role": "Facilities & Safety Lead",
+      "target_rto_hours": 2
+    }
+  ],
+  "step4_critical_applications_data": [
+    {
+      "application": "ERP/MRP system",
+      "data_location": "Cloud SaaS",
+      "backup": {
+        "method": "Vendor-managed backups",
+        "frequency": "Daily"
+      },
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Vendor availability",
+        "User MFA"
+      ]
+    },
+    {
+      "application": "Quality records repository",
+      "data_location": "Cloud document management",
+      "backup": {
+        "method": "Cloud backup/versioning",
+        "frequency": "Daily"
+      },
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": 8
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Quality team access"
+      ]
+    },
+    {
+      "application": "CAD/CAM file repository",
+      "data_location": "On-prem NAS + cloud copy",
+      "backup": {
+        "method": "Nightly sync",
+        "frequency": "Daily"
+      },
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": 8
+      },
+      "dependencies": [
+        "Local network",
+        "NAS availability"
+      ]
+    },
+    {
+      "application": "Shipping/carrier portal",
+      "data_location": "Vendor cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity",
+        "Carrier portal availability"
+      ]
+    },
+    {
+      "application": "Microsoft 365",
+      "data_location": "Cloud",
+      "backup": {
+        "method": "Vendor-managed",
+        "frequency": "Vendor SLA"
+      },
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 4
+      },
+      "dependencies": [
+        "Internet connectivity"
+      ]
+    }
+  ],
+  "step5_critical_equipment": [
+    {
+      "equipment": "CNC machines",
+      "location": "Production floor",
+      "redundancy": "Limited excess capacity across machines; vendor repair contract",
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Compressed air system",
+      "location": "Utility room",
+      "redundancy": "Preventive maintenance; backup compressor to be evaluated",
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Quality inspection equipment",
+      "location": "Quality lab",
+      "redundancy": "Partial redundancy for common inspections",
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Forklifts / material handling",
+      "location": "Warehouse",
+      "redundancy": "Rental vendor identified",
+      "targets": {
+        "rto_hours": 24,
+        "rpo_hours": null
+      }
+    },
+    {
+      "equipment": "Network/firewall",
+      "location": "Server room",
+      "redundancy": "Config backup; spare device to be defined",
+      "targets": {
+        "rto_hours": 8,
+        "rpo_hours": 24
+      }
+    },
+    {
+      "equipment": "UPS for network/server room",
+      "location": "Server room",
+      "redundancy": "UPS only; generator absent",
+      "targets": {
+        "rto_hours": 0,
+        "rpo_hours": null
+      }
+    }
+  ],
+  "step6_key_suppliers": [
+    {
+      "supplier": "Specialty metals supplier",
+      "contact_name": "Account Team",
+      "email": "orders@metals-demo.com",
+      "mobile": "+1-800-555-0501",
+      "service_or_product": "Specialty steel/aluminum",
+      "disruption_impact": "Production delays and missed customer ship dates",
+      "backup_supplier": "Secondary regional metals distributor",
+      "criticality": "High"
+    },
+    {
+      "supplier": "CNC repair vendor",
+      "contact_name": "Service Desk",
+      "email": "service@cncfix-demo.com",
+      "mobile": "+1-800-555-0502",
+      "service_or_product": "Machine repair and parts",
+      "disruption_impact": "Extended production outage if specialized parts delayed",
+      "backup_supplier": "OEM emergency support",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Compressed air service provider",
+      "contact_name": "Dispatch",
+      "email": "dispatch@airsvc-demo.com",
+      "mobile": "+1-614-555-0503",
+      "service_or_product": "Compressor maintenance",
+      "disruption_impact": "Plant-wide production stop",
+      "backup_supplier": "Rental compressor vendor to be confirmed",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Internet provider",
+      "contact_name": "Support",
+      "email": "support@isp-demo.com",
+      "mobile": "+1-800-555-0504",
+      "service_or_product": "Connectivity",
+      "disruption_impact": "ERP, shipping, and email outage",
+      "backup_supplier": "LTE failover to be defined",
+      "criticality": "High"
+    },
+    {
+      "supplier": "Freight carrier",
+      "contact_name": "Account Desk",
+      "email": "support@freight-demo.com",
+      "mobile": "+1-800-555-0505",
+      "service_or_product": "Outbound shipping",
+      "disruption_impact": "Missed delivery commitments",
+      "backup_supplier": "Secondary carrier",
+      "criticality": "Medium"
+    }
+  ],
+  "pre_identified_threat_scenarios": [
+    {
+      "threat": "Utility power outage",
+      "pillar": "Facility",
+      "likelihood": 3,
+      "impact": 5,
+      "existing_controls": "UPS for IT; no production generator documented",
+      "carrier_relevance": "Property and BI"
+    },
+    {
+      "threat": "Compressed air system failure",
+      "pillar": "Facility",
+      "likelihood": 3,
+      "impact": 5,
+      "existing_controls": "Preventive maintenance; rental option to be confirmed",
+      "carrier_relevance": "BI and equipment breakdown"
+    },
+    {
+      "threat": "CNC machine failure",
+      "pillar": "Business",
+      "likelihood": 4,
+      "impact": 4,
+      "existing_controls": "Vendor repair contract; limited redundancy",
+      "carrier_relevance": "Equipment breakdown and BI"
+    },
+    {
+      "threat": "ERP/MRP outage or ransomware",
+      "pillar": "Cyber",
+      "likelihood": 3,
+      "impact": 5,
+      "existing_controls": "MFA; vendor backup; restore test to be confirmed",
+      "carrier_relevance": "Cyber and BI"
+    },
+    {
+      "threat": "Specialty supplier disruption",
+      "pillar": "Business",
+      "likelihood": 3,
+      "impact": 4,
+      "existing_controls": "Secondary supplier identified",
+      "carrier_relevance": "Contingent BI"
+    }
+  ],
+  "gaps_to_be_defined": [
+    {
+      "field": "Production-grade generator status",
+      "reason": "Power recovery is a major BI severity factor.",
+      "priority": "High"
+    },
+    {
+      "field": "Backup restore test evidence",
+      "reason": "Needed to prove cyber/technology recovery confidence.",
+      "priority": "High"
+    },
+    {
+      "field": "Alternate manufacturing capacity",
+      "reason": "Carrier may ask how production continues if site unavailable.",
+      "priority": "High"
+    },
+    {
+      "field": "Equipment maintenance logs",
+      "reason": "Important for equipment breakdown and loss prevention.",
+      "priority": "Medium"
+    }
+  ],
+  "critical_processes_normalized": [
+    {
+      "category": "Production",
+      "process": "CNC production line operations",
+      "criticality": "High",
+      "owner_role": "Production Lead",
+      "target_rto_hours": 24
+    },
+    {
+      "category": "Quality",
+      "process": "Quality inspection and product release",
+      "criticality": "High",
+      "owner_role": "Quality Lead",
+      "target_rto_hours": 24
+    },
+    {
+      "category": "IT",
+      "process": "ERP/MRP scheduling and work orders",
+      "criticality": "High",
+      "owner_role": "IT/ERP Lead",
+      "target_rto_hours": 8
+    },
+    {
+      "category": "Logistics",
+      "process": "Shipping and customer fulfillment",
+      "criticality": "High",
+      "owner_role": "Production Lead",
+      "target_rto_hours": 48
+    },
+    {
+      "category": "Supply Chain",
+      "process": "Specialty metal/tooling procurement",
+      "criticality": "High",
+      "owner_role": "Production Lead",
+      "target_rto_hours": 72
+    },
+    {
+      "category": "Finance",
+      "process": "Invoicing and order billing",
+      "criticality": "Medium",
+      "owner_role": "Plant Manager",
+      "target_rto_hours": 72
+    },
+    {
+      "category": "Safety",
+      "process": "Employee safety and incident response",
+      "criticality": "High",
+      "owner_role": "Facilities & Safety Lead",
+      "target_rto_hours": 2
+    }
+  ],
+  "supplier_dependency_profile": {
+    "supplier_concentration_risk": "Derived from critical supplier list and backup supplier availability.",
+    "critical_suppliers_count": 4,
+    "backup_supplier_coverage": "Partial",
+    "carrier_relevance": "Supplier resilience helps reduce business interruption severity and restoration duration."
+  }
+}
